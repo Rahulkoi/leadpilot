@@ -23,8 +23,9 @@ export function AuthProvider({ children }) {
     }
     setLoading(false);
 
+    // On an unrecoverable auth error, clear the dead session and bounce to login.
     setOnAuthError(() => {
-      logout();
+      logout(true);
     });
   }, []);
 
@@ -62,11 +63,14 @@ export function AuthProvider({ children }) {
     return data;
   };
 
-  const logout = () => {
+  const logout = (redirect = false) => {
     clearTokens();
     setUser(null);
     setWorkspace(null);
     sessionStorage.removeItem('leadpilot_auth');
+    if (redirect && typeof window !== 'undefined' && window.location.pathname !== '/login') {
+      window.location.assign('/login');
+    }
   };
 
   return (

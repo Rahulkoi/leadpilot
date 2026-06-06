@@ -13,6 +13,8 @@ function formatErrorPayload(error) {
 let accessToken = null;
 let refreshToken = null;
 let onAuthError = null;
+// Single-flight: when many calls 401 at once, share ONE refresh attempt.
+let refreshPromise = null;
 
 export function setTokens(access, refresh) {
   accessToken = access;
@@ -26,13 +28,19 @@ export function getTokens() {
 export function clearTokens() {
   accessToken = null;
   refreshToken = null;
+  refreshPromise = null;
 }
 
 export function setOnAuthError(fn) {
   onAuthError = fn;
 }
 
-async function refreshAccessToken() {
+// Auth endpoints must never trigger the refresh→retry loop.
+function isAuthPath(path) {
+  return path.startsWith('/auth/');
+}
+
+async function doRefresh() {
   if (!refreshToken) return false;
   try {
     const res = await fetch(`${API_BASE}/auth/refresh`, {
@@ -43,12 +51,21 @@ async function refreshAccessToken() {
     if (res.ok) {
       const data = await res.json();
       accessToken = data.access_token;
+      if (data.refresh_token) refreshToken = data.refresh_token;
       return true;
     }
   } catch (e) {
-    console.error('Token refresh failed:', e);
+    // network error — treat as refresh failure
   }
   return false;
+}
+
+// Returns a shared promise so concurrent 401s only refresh once.
+function refreshAccessToken() {
+  if (!refreshPromise) {
+    refreshPromise = doRefresh().finally(() => { refreshPromise = null; });
+  }
+  return refreshPromise;
 }
 
 export async function api(path, options = {}) {
@@ -56,15 +73,14 @@ export async function api(path, options = {}) {
     'Content-Type': 'application/json',
     ...options.headers,
   };
-
   if (accessToken) {
     headers['Authorization'] = `Bearer ${accessToken}`;
   }
 
   let res = await fetch(`${API_BASE}${path}`, { ...options, headers });
 
-  // Try refresh on 401
-  if (res.status === 401 && refreshToken) {
+  // On 401 for a protected call, try ONE shared refresh, then retry once.
+  if (res.status === 401 && refreshToken && !isAuthPath(path)) {
     const refreshed = await refreshAccessToken();
     if (refreshed) {
       headers['Authorization'] = `Bearer ${accessToken}`;
@@ -72,12 +88,17 @@ export async function api(path, options = {}) {
     } else {
       clearTokens();
       if (onAuthError) onAuthError();
-      throw new Error('Session expired');
+      throw new Error('Your session expired — please sign in again.');
     }
   }
 
   if (!res.ok) {
     const error = await res.json().catch(() => ({ detail: 'Request failed' }));
+    // A 401 on an auth path (e.g. bad refresh token / wrong password) → clean logout.
+    if (res.status === 401 && !isAuthPath(path)) {
+      clearTokens();
+      if (onAuthError) onAuthError();
+    }
     throw new Error(formatErrorPayload(error));
   }
 
