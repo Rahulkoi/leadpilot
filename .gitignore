@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.env
+*.egg-info/
+dist/
+build/
+node_modules/
+.vite/
+.DS_Store
+*.log
+postgres_data/
+.venv/
+venv/
+*.db
+*.timestamp-*.mjs
+pitch/LeadPilot_Pitch.pdf
+pitch/slide-*.jpg
