@@ -21,7 +21,7 @@ services:
       - key: ANTHROPIC_API_KEY
         sync: false
       - key: JWT_SECRET
-        generateValue: true
+        sync: false   # set ONCE in the dashboard; never auto-regenerate (rotating it logs everyone out)
       - key: APP_ENV
         value: production
       - key: FRONTEND_URL
