@@ -10,8 +10,22 @@ function formatErrorPayload(error) {
   return 'Request failed';
 }
 
-let accessToken = null;
-let refreshToken = null;
+// Hydrate tokens SYNCHRONOUSLY at module load (before any component effect runs),
+// so a page refresh never fires an unauthenticated request and bounces to login.
+function hydrateFromStorage() {
+  try {
+    const raw = sessionStorage.getItem('leadpilot_auth') || localStorage.getItem('leadpilot_auth');
+    if (raw) {
+      const d = JSON.parse(raw);
+      return { access: d.access_token || null, refresh: d.refresh_token || null };
+    }
+  } catch (e) { /* ignore */ }
+  return { access: null, refresh: null };
+}
+const _initial = hydrateFromStorage();
+
+let accessToken = _initial.access;
+let refreshToken = _initial.refresh;
 let onAuthError = null;
 // Single-flight: when many calls 401 at once, share ONE refresh attempt.
 let refreshPromise = null;
