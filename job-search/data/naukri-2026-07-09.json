@@ -1,0 +1,818 @@
+[
+  {
+    "jobId": "260626033172",
+    "title": "GenAI / LLM Engineer",
+    "companyName": "Varite",
+    "experienceText": "6-10 Yrs",
+    "salary": "Not disclosed",
+    "location": "Pune, Gurugram, Bengaluru",
+    "skills": [
+      "Generative Ai",
+      "Generative AI / LLMs",
+      "prompt engineering",
+      "embeddings",
+      "LLM integration",
+      "ML concepts",
+      "Hugging Face",
+      "LLM"
+    ],
+    "createdDate": "2026-06-26T18:18:07.938Z",
+    "portalUrl": "https://www.naukri.com/job-listings-genai-llm-engineer-varite-pune-gurugram-bengaluru-6-to-10-years-260626033172",
+    "description": "Job Title : GenAI / LLM Engineer Location City : Gurgaon,Pune, Bangalore Experience Required : 6 to 10 Year(s) Shift: Day Shift Work Mode: Onsite Position Type: Contract Openings: 4 Interested candidate share there updated resume sangeeta.t@varite.com For more information contact sangeeta @ 8929376486 Company Name: VARITE INDIA PRIVATE LIMITED About The Client: An American multinational computer technology company headquartered in Austin, Texas, United States. A global technology provider offers a comprehensive suite of software solutions, encompassing a flagship relational database management system, enterprise resource planning, customer relationship management, and cloud services. Additionally, the company delivers middleware products, business intelligence tools, and industry-specific applications, addressing diverse business needs worldwide. As a key player in application development, it stewards a widely utilized programming language. These software solutions cater to businesses across various industries and are widely adopted for scalability, security, and innovation. About The Job: We are looking for a skilled GenAI / LLM Engineer to design, develop, and deploy AI-driven solutions leveraging Large Language Models (LLMs). The role involves working on scalable AI applications hosted on cloud platforms, particularly within AWS environments . Cloud Requirement (Important) Candidates should have experience working on AI/ML solutions deployed on AWS cloud Specific AWS service expertise is not mandatory; however, practical exposure to AI workloads in an AWS environment is required Understanding of cloud architecture, deployment, and integration is essential While candidates may come from diverse cloud backgrounds, the client expects practical experience working on AI solutions hosted within AWS environments . Candidates with only theoretical knowledge or no hands-on AWS exposure may not be suitable for this role. Key Responsibilities Design and develop Generative AI solutions using LLMs (e.g., OpenAI, Bedrock, Hugging Face, etc.) Build and deploy end-to-end AI/ML pipelines on cloud platforms Work on LLM integration , prompt engineering, and model fine-tuning Develop and implement API-based AI services Collaborate with cross-functional teams to deliver business-driven AI use cases Ensure scalability, performance, and reliability of AI solutions deployed on cloud infrastructure Contribute to solution architecture for cloud-based AI deployments (preferably AWS) Qualifications: Hands-on experience with Generative AI / LLMs Strong understanding of ML concepts and NLP techniques Experience in Python programming and relevant AI/ML frameworks Exposure to prompt engineering, embeddings, vector databases Experience building or working on AI solutions hosted on cloud platforms Good to Have Exposure to AWS Bedrock, SageMaker, or similar AI services Experience with MLOps pipelines Familiarity with Azure or other cloud platforms , along with AWS adaptability Prior experience in enterprise AI deployments How to Apply: Interested candidates are invited to submit their resume using the apply online button on this job post. Equal Opportunity Employer: VARITE is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. We do not discriminate on the basis of race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, marital status, veteran status, or disability status. Unlock Rewards: Refer Candidates and Earn. If you're not available or interested in this opportunity, please pass this along to anyone in your network who might be a good fit and interested in our open positions. VARITE offers a Candidate Referral program, where you'll receive a one-time referral bonus based on the following scale if the referred candidate completes a three-month assignment with VARITE. Exp Req - Referral Bonus 0 - 2 Yrs. - INR 5,000 2 - 6 Yrs. - INR 7,500 6 + Yrs. - INR 10,000 About VARITE: VARITE is a global staffing and IT consulting company providing technical consulting and team augmentation services to Fortune 500 Companies in USA, UK, CANADA and INDIA. VARITE is currently a primary and direct vendor to the leading corporations in the verticals of Networking, Cloud Infrastructure, Hardware and Software, Digital Marketing and Media Solutions, Clinical Diagnostics, Utilities, Gaming and Entertainment, and Financial Services."
+  },
+  {
+    "jobId": "090626021656",
+    "title": "GenAI Engineer",
+    "companyName": "Ascendion Engineering",
+    "experienceText": "1-2 Yrs",
+    "salary": "Not disclosed",
+    "location": "Hybrid - Bengaluru",
+    "skills": [
+      "Retrieval Augmented Generation",
+      "llm",
+      "Python",
+      "Cloud",
+      "Generation"
+    ],
+    "createdDate": "2026-07-01T03:57:39.918Z",
+    "portalUrl": "https://www.naukri.com/job-listings-genai-engineer-ascendion-engineering-bengaluru-1-to-2-years-090626021656",
+    "description": "Key Responsibilities Lead the implementation and delivery of AI and Generative AI applications. Design end-to-end AI systems using commercial and open-source tools. Translate business requirements into scalable AI-driven solutions. Collaborate with data engineering teams to ensure data quality, governance, and smooth data flows. Define reference architectures, technical roadmaps, and best practices for AI applications. Design and manage data ingestion pipelines, model training environments, CI/CD, and monitoring systems. Use containerization and cloud services to deploy and scale AI systems. Ensure scalability, reliability, security, and maintainability of AI solutions. Provide technical mentorship and conduct knowledge-sharing sessions. Requirements 1+ years of experience in AI, Machine Learning, or related roles. Strong experience building AI agents using LangGraph, AutoGen, or CrewAI . Proficiency in Python and ML/DL frameworks such as TensorFlow, PyTorch, Keras . Solid understanding of Deep Learning and NLP (RNN, CNN, LSTM, Transformers). Experience with cloud platforms ( AWS, Azure, or GCP ) for AI deployments. Strong knowledge of distributed systems, REST APIs, GraphQL, and microservices. Familiarity with event-driven architectures and message brokers (Kafka, RabbitMQ). Good to Have Experience with Docker, Kubernetes, and CI/CD tools (Jenkins, GitLab). Knowledge of SQL and NoSQL databases (PostgreSQL, MongoDB, Cassandra). Experience with Infrastructure as Code (Terraform, CloudFormation). Hands-on exposure to Hugging Face, OpenAI APIs, and other LLM tools. Experience with MLOps / LLMOps, model training, and fine-tuning (GPT-4, LLaMA, PaLM). Familiarity with monitoring and logging tools (Prometheus, Grafana, ELK)."
+  },
+  {
+    "jobId": "060726026928",
+    "title": "GenAI Engineer",
+    "companyName": "Independent Recruitment Consultant (freelancer)",
+    "experienceText": "4-9 Yrs",
+    "salary": "11-20 Lacs PA",
+    "location": "Hybrid - Bengaluru",
+    "skills": [
+      "Azure Ai Services",
+      "TypeScript",
+      "Ai Algorithms",
+      "Github Copilot",
+      "Python",
+      "generative ai",
+      "Node.js",
+      "Ci/Cd"
+    ],
+    "createdDate": "2026-07-06T13:34:43.030Z",
+    "portalUrl": "https://www.naukri.com/job-listings-genai-engineer-independent-recruitment-consultant-freelancer-bengaluru-4-to-9-years-060726026928",
+    "description": "Overview We are seeking a highly autonomous full-stack engineer focused on building and deploying Generative AI applications and AI agents . This individual will work across frontend and backend, design and integrate LLM-powered features, and leverage Azure cloud services including vector search and modern deployment architectures. Technical Skills & Responsibilities Full-Stack & Cloud Engineering Strong experience with modern frontend + backend stacks (e.g., React, Node.js, Python, TypeScript, FastAPI, etc.) Understands API design, modular architecture, and secure data flows LLM & GenAI Integration Ha nds-on experience calling LLMs via API, including prompt orchestration and function calling Skilled at indexing and retrieving data from vector databases (e.g., Azure AI Search hybrid + vector search ) AI Agent Frameworks Experience building AI agents , including: Attaching skills/plugins exposed as APIs Using function calling / OpenAI tools paradigm Familiarity with Semantic Kernel and Azure AI Agents Framework Knowledge of MCP (Model Context Protocol) to expose internal systems and APIs as agent capabilities DevOps / CI-CD / Azure Proficient with Git and repository branching strategies Builds CI/CD pipelines and deploys workloads to Azure: Azure Web Apps / Azure Container Apps / AKS / ACR Monitoring, observability, and strong operational mindset AI-Augmented Development Proficient with AI coding assistants (Cursor, GitHub Copilot, etc.) to maximize autonomy and delivery velocity Behavioral & Delivery Expectations Operates independently, takes ownership from concept to deployment Problem-solver with strong communication skills Thrives in fast-paced environments and continuously learns Thinks proactively about reliability, performance, and security"
+  },
+  {
+    "jobId": "040726008404",
+    "title": "Customization Developer",
+    "companyName": "Tata Consultancy Services",
+    "experienceText": "4-8 Yrs",
+    "salary": "Not disclosed",
+    "location": "Hyderabad, Chennai, Bengaluru",
+    "skills": [
+      "Pandas",
+      "Python",
+      "Rest",
+      "Unit Testing",
+      "UNIT",
+      "Customization",
+      "Software testing",
+      "Custom"
+    ],
+    "createdDate": "2026-07-04T05:03:02.633Z",
+    "portalUrl": "https://www.naukri.com/job-listings-customization-developer-tata-consultancy-services-hyderabad-chennai-bengaluru-4-to-8-years-040726008404",
+    "description": "Customization Developer Bengaluru / Chennai / Hyderabad Primary : Python Programming (Core Python, OOP concepts), Pandas, REST, Web framework - CherryPy, FastAPI Secondary : Unit Testing & Integration Testing (Python-based testing frameworks like pytest/unittest), PyLint, MyPy Good to Have :Robot Automation, Understing of SDK frameworks, Microservices, Kubernetes, RH OpenShift, Jira, Git , Monitoring tools (Grafana, Prometheus, OSS dashboards)"
+  },
+  {
+    "jobId": "250626043840",
+    "title": "Looking For GenAI Engineer",
+    "companyName": "Gainwell Technologies",
+    "experienceText": "5-8 Yrs",
+    "salary": "20-35 Lacs PA",
+    "location": "Remote",
+    "skills": [
+      "Generative Ai",
+      "Natural Language Processing",
+      "Cloud",
+      "Machine Learning",
+      "Python",
+      "LLM",
+      "Languages",
+      "Processing"
+    ],
+    "createdDate": "2026-06-25T13:36:40.448Z",
+    "portalUrl": "https://www.naukri.com/job-listings-looking-for-genai-engineer-gainwell-technologies-bengaluru-5-to-8-years-250626043840",
+    "description": "Summary Seeking a highly skilled AI and GEN AI Engineer to design, develop, and deploy advanced AI and Generative AI (Gen AI) solutions, across our healthcare technology platforms. This role involves building and optimizing AI and GEN AI technologies, integrating them into existing systems, and ensuring their effectiveness in improving healthcare outcomes and operational efficiency while maintaining compliance with industry standards. This role is strictly involved in the development of the product and does not involve access to Protected Health Information (PHI) & Personally Identifiable Information (PII) or any secured/confidential client data. The work is limited to application development and does not include handling or processing of sensitive health information. Role Description Development based on AI/ GEN AI Design, build, and train machine learning, deep learning, time series models, Gen AI (Multi modal LLMs), predictive analytics, Natural Language Processing, Image Processing solutions for healthcare applications. Experienced in multiple LLM fine tuning techniques. Experienced in building GEN AI solutions using RAG architecture. Skilled in both Lang Chain and Lang Graph. Experience in Agentic AI Frameworks and Workflow using Lang Chain, Lang Graph or Crew AI or Open AI Swarm. Experienced in multiple Vector Databases as well as Graph Database Skilled in Agentic AI Framework and has built at least one solution using Agentic AI. End-to-End AI Solution Deployment \u2013 Develop, test, and deploy AI solutions in cloud and on-premises environments, ensuring reliability, scalability, and real-world impact. Data Processing \u2013 Work with large healthcare datasets, performing data preprocessing, feature engineering, and model training while ensuring compliance with HIPAA and other regulatory standards. System Integration \u2013 Skilled in API development and integrations. Implement and optimize AI models within Gain well\u2019s existing technology stack, collaborating with software engineers to ensure seamless integration. Experienced in ML Ops and LLM Ops. Experienced in evaluating models and continuous performance monitoring of both ML/DL and LLMs. Experienced in applying security measures in GEN AI solutions, implementing guard rails. Performance Optimization \u2013 Continuously monitor, refine, and optimize AI / GEN AI models for accuracy, efficiency, and speed, leveraging ML Ops and LLM Ops best practices. AI Research & Innovation \u2013 Stay updated with the latest AI/ML/ GEN AI advancements, exploring new technologies and methodologies to enhance solution effectiveness. Compliance & Security \u2013 Ensure AI implementations adhere to healthcare industry regulations, ethical AI principles, and data privacy standards. Automation & Workflow Enhancement \u2013 Identify opportunities to automate workflows and optimize business processes using AI-driven solutions. Front End Development \u2013 Stream lit is a must. Good to have React, Angular or Vue.js Leadership Skills \u2013 Should be able to work as a team lead, interface with team leads of other functions/departments, understand business requirements and translate the same to an appropriate solution that is feasible to develop and deploy. What We\u2019re Looking For Bachelor or Master\u2019s or higher in Computer Science, AI, Data Science, Engineering or a related field. 5 plus to around 15 years of experience in AI/ML engineering, with a focus on developing and deploying AI solutions. Hands-on expertise in machine learning, deep learning, Gen AI (multi modal LLMs), NLP, and computer vision. Strong programming skills in Python, TensorFlow, PyTorch, and other AI frameworks. Experience developing, deploying and finetuning LLMs (GPT, Gemini, Claude or similar) for real world applications including prompt engineering, model optimization and inference efficiency. Experience with cloud platforms (AWS, Azure, or GCP) and MLOps for scalable AI deployments. Proficiency in working with big data technologies (Spark, Hadoop, SQL, NoSQL databases). Strong problem-solving skills with the ability to translate business challenges into AI-driven solutions. Knowledge of healthcare AI applications and regulatory compliance (HIPAA, CMS) is a plus. Understanding of business use cases, strong interpersonal skills, architecting skills and abilities to convince multiple stakeholders. What You Should Expect in This Role Fully Remote Opportunity \u2013 Work from anywhere in India"
+  },
+  {
+    "jobId": "260626905778",
+    "title": "GenAI Engineer",
+    "companyName": "Edurun",
+    "experienceText": "5-10 Yrs",
+    "salary": "16-27.5 Lacs PA",
+    "location": "Bengaluru",
+    "skills": [
+      "GenAI",
+      "Zapier",
+      "n8n"
+    ],
+    "createdDate": "2026-06-26T04:50:17.249Z",
+    "portalUrl": "https://www.naukri.com/job-listings-genai-engineer-edurun-bengaluru-5-to-10-years-260626905778",
+    "description": "Should have 5+ years of experience in GenAI.Hands-on experience building process flows or automations with tools such as n8n, Zapier, Power Automate, or Airflow.Exposure to LLM agent frameworks such as LangChain, CrewAI, AutoGen, or Semantic Kernel."
+  },
+  {
+    "jobId": "120626925069",
+    "title": "GenAI Engineer",
+    "companyName": "Sonata Software",
+    "experienceText": "5-8 Yrs",
+    "salary": "Not disclosed",
+    "location": "Hyderabad, Bengaluru",
+    "skills": [
+      "ai engineer",
+      "insurance",
+      "python",
+      "cloud security",
+      "test automation",
+      "ai",
+      "llm",
+      "enterprise systems"
+    ],
+    "createdDate": "2026-06-12T16:03:38.647Z",
+    "portalUrl": "https://www.naukri.com/job-listings-genai-engineer-sonata-software-ltd-hyderabad-bengaluru-5-to-8-years-120626925069",
+    "description": "Job Title- Generative AI Engineer Location- Hyderabad/Bangalore Roles and Responsibilities We are looking for a highly skilled Senior Generative AI Engineer with deep expertise in Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Azure AI ecosystem. In this role, you will design, develop, and productionize GenAI-powered solutions that address real-world business problems. You will work closely with cross-functional teams including data engineering, product, and cloud engineering to build scalable, secure, and high-performance AI applications. LLM GenAI Development Design, fine-tune, and deploy Large Language Models (LLMs) for enterprise use cases. Build and optimize Retrieval-Augmented Generation (RAG) pipelines for contextual and domain-aware AI systems. Azure AI Cloud Engineering Build and manage GenAI workloads using Azure OpenAI, Azure AI Search, Azure ML, and related Azure services. Deploy scalable and secure AI workloads following best practices for identity, networking, data governance, and monitoring. Solution Architecture Architect end-to-end AI systems combining LLMs, vector databases, RAG, caching layers, orchestration engines, and monitoring dashboards. Integrate GenAI solutions with enterprise applications via APIs, microservices, and event-driven architectures. Data RAG Pipeline Engineering Implement data ingestion, embedding generation, and indexing pipelines using vector stores (e.g., Azure AI Search, Pinecone, FAISS, Chroma). Enhance RAG pipelines with ranking, grounding, hallucination mitigation, and context optimization techniques. Software Engineering Develop robust backend components using Python, FastAPI/Flask, and modern DevOps/CI-CD tools. Write high-quality, maintainable, testable AI pipeline code. Collaboration Impact Partner with product stakeholders to translate ambiguity into technical solutions. Mentor junior engineers and champion GenAI best practices internally. Qualifications 5-8 years of total professional experience in software/data/AI engineering. Strong hands-on experience with Python and ecosystem libraries (Transformers, LangChain/LlamaIndex, FastAPI, PyTorch). Proven experience building and deploying LLM-based solutions (GPT, Llama, Mistral, etc.). Deep understanding of RAG architectures, prompt engineering, embeddings, vector search, and evaluation techniques. Experience with Azure AI services: Azure OpenAI Azure AI Search (Vector Search) Azure ML Azure Cognitive Services Experience with vector DBs (Azure AI Search, Pinecone, Weaviate, Milvus, FAISS, Chroma). Strong grounding in NLP concepts, tokenization, embeddings, transformers, and model evaluation. Experience building production-grade APIs, microservices, and scalable backend architecture. Understanding of cloud security, responsible AI principles, and model governance."
+  },
+  {
+    "jobId": "070726502011",
+    "title": "Software Engineer",
+    "companyName": "Cisco",
+    "experienceText": "3-8 Yrs",
+    "salary": "Not disclosed",
+    "location": "Bengaluru",
+    "skills": [
+      "Product management",
+      "Automation",
+      "Coding",
+      "Postgresql",
+      "Workflow",
+      "SDK",
+      "Oracle",
+      "cisco"
+    ],
+    "createdDate": "2026-07-07T11:35:47.000Z",
+    "portalUrl": "https://www.naukri.com/job-listings-software-engineer-cisco-bengaluru-3-to-8-years-070726502011",
+    "description": "Meet the Team The Sales Planning and Product Management team, within Enterprise Data & AI Enablement, delivers enterprise-scale Go-to-Market (GTM) planning and performance management solutions leveraging industry-leading platforms such as Anaplan and Pigment. Our solutions support sales territory planning, account assignments, quota management, and goal cascading across the organization. By enabling streamlined sales hierarchy management, territory design, account allocation, and target setting, we help drive sales readiness and seamless integration with sales coverage and compensation systems. Our mission is to empower sales teams with accurate targets, actionable insights, and intelligent planning capabilities that accelerate revenue growth. Your Impact As a Full Stack AI Developer , you will design, build, and deploy AI-powered applications that enhance user experience, automate business processes, and deliver intelligent solutions for the Sales Planning domain. Key Responsibilities Develop and implement AI-driven applications using modern Generative AI and Agentic AI frameworks. Design and build intelligent assistants, chatbots, AI agents, and workflow automation solutions using Large Language Models (LLMs). Integrate AI services and APIs, including Claude, OpenAI, MCP Servers, LangChain, Vercel AI SDK, and other emerging AI platforms. Implement Retrieval-Augmented Generation (RAG) architectures using vector databases, embeddings, semantic search, and knowledge retrieval techniques. Build proof-of-concepts (POCs) and pilot solutions to evaluate emerging AI technologies and their business impact. Develop scalable full-stack applications using modern frontend and backend technologies. Collaborate with product managers, architects, and business stakeholders to translate requirements into technical solutions. Create technical design documents, architecture diagrams, implementation plans, and user-facing documentation. Troubleshoot, debug, and resolve issues across development, testing, and production environments. Contribute to continuous improvement of engineering practices, coding standards, DevOps processes, and AI development methodologies. Stay current with advancements in AI, machine learning, software engineering, and cloud technologies, bringing innovative ideas to the team. Work independently while effectively collaborating with cross-functional teams to deliver high-quality solutions on schedule. Technical Skills: AI & Generative AI Python, FastAPI AI / ML Large Language Models (LLMs) Prompt Engineering Agentic AI Systems Retrieval-Augmented Generation (RAG) LangChain / LangGraph MCP (Model Context Protocol) Servers Vector Databases Embeddings & Semantic Search AI Chatbot Development OpenAI, Claude, and other Foundation Model APIs GitHub Copilot, Cursor AI, and AI-assisted development tools REST APIs Databases PostgreSQL Oracle Redis Snowflake Cloud & DevOps Docker Kubernetes CI/CD Pipelines Jenkins GitHub Actions Git & GitHub Security & Authentication JWT OAuth 2.0 Secure API Development Minimum Qualifications Bachelor s degree in computer science, Engineering, Information Technology, or a related field with upto 3 years of relevant experience , OR Masters degree with 2+ years of relevant experience . Hands-on experience in Full Stack Development using modern frontend and backend technologies. Strong experience in Python development and AI/Generative AI technologies. Experience with relational and NoSQL databases. Proven ability to design, develop, test, and deploy scalable software solutions. Preferred Qualifications User Experience (UX) Design Snowflake Angular / React JS Good presentation skills Adoptive to new technologies Why Cisco At Cisco, we re revolutionizing how data and infrastructure connect and protect organizations in the AI era and beyond. We ve been innovating fearlessly for 40 years to create solutions that power how humans and technology work together across the physical and digital worlds. These solutions provide customers with unparalleled security, visibility, and insights across the entire digital footprint. Fueled by the depth and breadth of our technology, we experiment and create meaningful solutions. Add to that our worldwide network of doers and experts, and you ll see that the opportunities to grow and build are limitless. We work as a team, collaborating with empathy to make really big things happen on a global scale. Because our solutions are everywhere, our impact is everywhere. We are Cisco, and our power starts with you. Disclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying."
+  },
+  {
+    "jobId": "110326506631",
+    "title": "Python FastAPI Developer",
+    "companyName": "Qloron Technology",
+    "experienceText": "3-5 Yrs",
+    "salary": "Not disclosed",
+    "location": "Bengaluru",
+    "skills": [
+      "Computer science",
+      "Front end",
+      "Data management",
+      "Postgresql",
+      "MySQL",
+      "Debugging",
+      "Unit testing",
+      "Information technology"
+    ],
+    "createdDate": "2026-03-11T13:38:52.000Z",
+    "portalUrl": "https://www.naukri.com/job-listings-python-fastapi-developer-qloron-pvt-ltd-bengaluru-3-to-5-years-110326506631",
+    "description": "Experience: 3 5 Years Location: Hyderabad / Bangalore (Hybrid/Onsite) Employment Type: Full-time Job Summary We are looking for a skilled Python FastAPI Developer with 3 5 years of experience in building high-performance backend applications and APIs. The ideal candidate should have strong experience in Python, FastAPI, REST APIs, and cloud-based microservices architecture . Key Responsibilities Design, develop, and maintain RESTful APIs using Python and FastAPI . Build scalable backend services and microservices-based applications. Integrate third-party APIs and services. Write clean, maintainable, and efficient code following best practices. Collaborate with front-end developers, DevOps teams, and product managers. Optimize applications for performance, scalability, and security . Work with databases and ensure proper data management. Participate in code reviews, debugging, and testing . Required Skills Strong experience in Python programming (3 5 years) . Hands-on experience with FastAPI or Flask/Django frameworks . Experience building REST APIs and microservices . Good knowledge of SQL / NoSQL databases (PostgreSQL, MySQL, MongoDB) . Understanding of Docker, CI/CD pipelines, and Git . Experience with API authentication (JWT, OAuth) . Knowledge of cloud platforms such as AWS, Azure, or GCP . Familiarity with async programming in Python . Preferred Skills Experience with Kafka / RabbitMQ / message queues . Knowledge of Kubernetes and containerized deployments . Experience with unit testing frameworks (PyTest) . Exposure to AI/ML integration or data pipelines . Education Bachelor s degree in Computer Science, Information Technology, or related field . Location Hyderabad / Bangalore"
+  },
+  {
+    "jobId": "180226501082",
+    "title": "GenAI Engineer",
+    "companyName": "Qloron Technology",
+    "experienceText": "4-8 Yrs",
+    "salary": "Not disclosed",
+    "location": "Bengaluru",
+    "skills": [
+      "Backend",
+      "Architecture",
+      "Enterprise applications",
+      "Javascript",
+      "System design",
+      "MCP",
+      "Middleware",
+      "AWS"
+    ],
+    "createdDate": "2026-02-18T11:02:34.000Z",
+    "portalUrl": "https://www.naukri.com/job-listings-genai-engineer-qloron-pvt-ltd-bengaluru-4-to-8-years-180226501082",
+    "description": "Job Title: GenAI Engineer- Skills: GenAI, Typescript, Javascript, AWS Experience: 4 8 years Location: Remote & India (Hybrid)- Job Locations: Gurgaon, Haryana, India; Chennai, Tamil Nadu, India; Bangalore, Karnataka, India Role Overview We are seeking a GenAI Engineer with strong hands-on experience in building, deploying, and scaling enterprise-grade Generative AI solutions. The ideal candidate will have deep expertise in LLM internals, Retrieval Augmented Generation (RAG), and cloud-native microservices, with the ability to translate AI capabilities into secure, scalable enterprise applications. Key Responsibilities Design and develop GenAI solutions leveraging AWS services such as Lambda, Managed Airflow (MWAA), Bedrock, S3, and DynamoDB. Build and optimize RAG-based architectures using vector databases and advanced text processing techniques. Work with LLMs and enterprise chat platforms including ChatGPT, OpenAI APIs, Anthropic (Claude), and Ollama. Develop and maintain enterprise-level MCP servers and GenAI backend services. Design and deploy containerized microservices using Docker and Kubernetes. Integrate vector databases such as Weaviate for semantic search and knowledge retrieval. Ensure scalability, security, observability, and compliance of GenAI solutions in enterprise environments. Collaborate with architects, product teams, and stakeholders to align AI solutions with business use cases. Provide technical guidance and contribute to architectural decisions for GenAI platforms. Required Technical Skills Strong understanding of AWS services: Lambda, Bedrock, MWAA (Managed Airflow), S3, DynamoDB. In-depth knowledge of LLM internals, RAG architectures, vector databases, NLP, and text processing pipelines. Hands-on experience with enterprise chat systems using ChatGPT, OpenAI, Anthropic (Claude), and/or Ollama. Experience building enterprise-scale MCP servers and AI middleware platforms. Proficiency in Docker, Kubernetes, and microservices architecture. Hands-on experience with vector databases such as Weaviate (or similar). Strong programming experience in TypeScript / JavaScript . Knowledge on building Chrome Extensions. Good to Have Experience with API gateways, authentication, and authorization in AI systems. Exposure to CI/CD pipelines and MLOps practices for GenAI workloads. Knowledge of observability tools for monitoring AI services and model performance. Soft Skills Strong problem-solving and system design skills. Ability to explain complex GenAI concepts to non-technical stakeholders. Proactive learner with a strong ownership mindset."
+  },
+  {
+    "jobId": "060726922108",
+    "title": "Custom Software Engineer",
+    "companyName": "Accenture",
+    "experienceText": "2-5 Yrs",
+    "salary": "Not disclosed",
+    "location": "Bengaluru",
+    "skills": [
+      "software engineer",
+      "python",
+      "ai",
+      "cloud platforms",
+      "machine learning",
+      "backend development",
+      "artificial intelligence",
+      "nosql"
+    ],
+    "createdDate": "2026-07-06T12:13:46.274Z",
+    "portalUrl": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-2-to-5-years-060726922108",
+    "description": "About The Role Project Role : Custom Software Engineer Project Role Description : Develop custom software solutions to design, code, and enhance components across systems or applications. Use modern frameworks and agile practices to deliver scalable, high-performing solutions tailored to specific business needs. Must have skills : Generative AI Good to have skills : Machine Learning, Cloud Automation DevOps, Nvidia Omniverse Minimum 3 year(s) of experience is required Educational Qualification : 15 years full time education Summary :We are looking for a skilled AI Refinery Developer to maintain, enhance, and scale an existing AI application/service built on AI Refinery (AIR). The solution is developed using FastAPI and is tightly integrated with NVIDIA Omniverse, enabling intelligent interactions within 3D environments. The role involves building AI-driven features, RAG-based systems, orchestrator services, and backend integrations to support 3D workflows and internal project needs. Roles & Responsibilities: -Maintain, optimize, and extend the existing AI application/service built on AI Refinery (AIR). -Enhance AI chat capabilities that respond using contextual information derived from the active 3D environment/scene. -Manage and improve orchestrator-based tool services used for manipulating or controlling 3D objects within NVIDIA Omniverse. -Develop and maintain RAG-based (Retrieval-Augmented Generation) answering systems for historical project documentation and knowledge retrieval. -Work with and configure multiple AIR services integrated into the application. -Ensure seamless connectivity between backend services, AI models, and 3D platform workflows. -Troubleshoot issues, optimize system performance, and ensure stability of AI-driven features. Professional & Technical Skills: Must-Have Skills -Strong proficiency in Python and FastAPI for backend development. -Experience with AI Refinery (AIR), LangChain, or similar AI orchestration platforms. -Hands-on experience with AI/ML integrations in production environments. -Practical understanding of RAG (Retrieval-Augmented Generation) architecture and pipelines. -Experience working with SQL, NoSQL, and Vector Databases (e.g., Pinecone, FAISS, Chroma). -Familiarity with document analysis, embedding models, and chat-based AI tools.Good to Have Skills -Experience working with cloud platforms (Azure/AWS/GCP) and DevOps practices. -Familiarity with 3D platforms or workflows, especially NVIDIA Omniverse. -Experience with orchestrator frameworks, API management, or microservices architecture. Additional Information-Primary Skill:AI / Artificial Intelligence (as per Accenture standard taxonomy). -This role may require collaboration with cross-functional teams including 3D developers, AI engineers, and platform teams. -The project involves niche AI workflows that integrate deeply with 3D simulation and advanced visualization environments. -Exposure to NVIDIA technologies or synthetic data workflows will be an added advantage. -This position is based at our Bengaluru office. -A 15 years full time education is required. Qualification 15 years full time education"
+  },
+  {
+    "jobId": "030726024475",
+    "title": "Python Developer with FastAPI,GenAI",
+    "companyName": "Naukri E Hire Campaign",
+    "experienceText": "5-9 Yrs",
+    "salary": "Not disclosed",
+    "location": "Pune, Bengaluru, Delhi / NCR",
+    "skills": [
+      "generative ai",
+      "Python Programmer",
+      "Python Developer",
+      "Fast API",
+      "Python Development",
+      "Python",
+      "Artificial Intelligence",
+      "Development"
+    ],
+    "createdDate": "2026-07-03T10:42:21.314Z",
+    "portalUrl": "https://www.naukri.com/job-listings-python-developer-with-fastapi-genai-naukri-e-hire-campaign-pune-bengaluru-delhi-ncr-5-to-9-years-030726024475",
+    "description": "Roles and Responsibilities : Design, develop, test, and deploy high-quality Python applications using Fast API framework. Collaborate with cross-functional teams to identify requirements and implement solutions that meet business needs. Develop scalable and efficient algorithms for data processing, machine learning models integration into the application. Troubleshoot issues and optimize system performance. Job Requirements : 5.5-9 years of experience in Python development with expertise in Fast API framework. Strong understanding of generative AI concepts and their implementation in software development. Proficiency in writing clean, modular, well-documented code adhering to best practices."
+  },
+  {
+    "jobId": "090626024480",
+    "title": "GenAI Engineer",
+    "companyName": "Optum",
+    "experienceText": "5-8 Yrs",
+    "salary": "Not disclosed",
+    "location": "Hybrid - Hyderabad, Bengaluru",
+    "skills": [
+      "Python",
+      "GenAI",
+      "RAG",
+      "LLM"
+    ],
+    "createdDate": "2026-06-09T10:20:04.253Z",
+    "portalUrl": "https://www.naukri.com/job-listings-genai-engineer-optum-hyderabad-bengaluru-5-to-8-years-090626024480",
+    "description": "Design, develop, and maintain RAG-based AI systems using Python and Azure AI services. Build backend services using FastAPI, Flask, and Quart, with an emphasis on modular, scalable design. Develop interactive UIs using React, npm, and Next.js. Implement and optimize AI workflows using Azure OpenAI (LLMs), Azure AI Search, Cosmos DB, Storage Accounts, and related Azure-native components. Design and build AI agents, including autonomous task agents, tool-using agents, and LLM function-calling architectures. Write clean, maintainable, and efficient Python code for data ingestion, embedding pipelines, prompt flows, vector interactions, and retrieval logic. Participate in architecture discussions to design fault-tolerant, production-grade AI systems. Contribute to best practices related to observability, performance, scalability, and CI/CD. Collaborate cross-functionally with product and cloud engineering teams to implement new features. Contribute to Java-based services built using Spring Boot as part of the broader platform ecosystem."
+  },
+  {
+    "jobId": "020426508721",
+    "title": "GenAI Engineer",
+    "companyName": "Mobile Programming",
+    "experienceText": "5-10 Yrs",
+    "salary": "Not disclosed",
+    "location": "Bengaluru",
+    "skills": [
+      "Backend",
+      "Monitoring tools",
+      "Architecture",
+      "Analytical",
+      "Javascript",
+      "Programming",
+      "System design",
+      "Middleware"
+    ],
+    "createdDate": "2026-04-02T12:45:07.000Z",
+    "portalUrl": "https://www.naukri.com/job-listings-genai-engineer-mobileprogramming-bengaluru-5-to-10-years-020426508721",
+    "description": "We are looking for a skilled GenAI Engineer to design, build, and scale enterprise-grade Generative AI solutions The ideal candidate should have strong expertise in LLMs, RAG architectures, and cloud-native development, with the ability to deliver secure and scalable AI-powered applications Key Responsibilities Design and develop Generative AI solutions using AWS services (Lambda, Bedrock, MWAA, S3, DynamoDB) Build and optimize RAG (Retrieval Augmented Generation) architectures Work with LLMs and enterprise chat platforms (OpenAI, ChatGPT, Claude, Ollama) Develop and maintain GenAI backend services and MCP servers Design and deploy containerized microservices using Docker and Kubernetes Integrate vector databases (Weaviate or similar) for semantic search Ensure scalability, security, and observability of AI systems Collaborate with cross-functional teams to align AI solutions with business needs Contribute to architecture decisions and technical strategy Required Skills Strong experience with AWS (Lambda, Bedrock, MWAA, S3, DynamoDB) Deep understanding of LLMs, RAG, NLP, and text processing pipelines Hands-on with OpenAI APIs, ChatGPT, Anthropic (Claude), Ollama Experience in microservices architecture, Docker, Kubernetes Knowledge of vector databases (Weaviate or similar) Strong programming skills in TypeScript / JavaScript Experience in building enterprise AI platforms / middleware Knowledge of Chrome Extension development Good to Have Experience with API gateways, authentication & authorization Exposure to CI/CD and MLOps for AI systems Familiarity with observability and monitoring tools Experience in enterprise-scale system design Soft Skills Strong problem-solving and analytical thinking Ability to explain complex AI concepts to non-technical stakeholders Proactive mindset with strong ownership and accountability Skills (1 Line) GenAI, LLM, RAG, AWS, TypeScript, JavaScript, Docker, Kubernetes, Vector DB"
+  },
+  {
+    "jobId": "170626037511",
+    "title": "Generative AI Engineer",
+    "companyName": "Infosys",
+    "experienceText": "6-10 Yrs",
+    "salary": "Not disclosed",
+    "location": "Mangaluru, Mysuru, Bengaluru",
+    "skills": [
+      "Agentic Ai",
+      "GENERATIVE AI",
+      "Langchain",
+      "RAG",
+      "Python",
+      "Langgraph",
+      "Artificial Intelligence"
+    ],
+    "createdDate": "2026-07-08T03:12:57.513Z",
+    "portalUrl": "https://www.naukri.com/job-listings-generative-ai-engineer-infosys-mangaluru-mysuru-bengaluru-6-to-10-years-170626037511",
+    "description": "Role & responsibilities Handson engineer to build Pythonbased GenAI and AWS Bedrock solutions , contributing to RAG pipelines, agent workflows, and production-ready AI features under senior guidance. Key Responsibilities Develop GenAI features and workflows using Python and AWS Bedrock Implement RAG pipelines (chunking, embeddings, retrieval, grounding) Build single/multi-step agent workflows using LangChain / LangGraph Integrate LLMs with APIs, tools, and enterprise applications Write tested, maintainable Python code with CI/CD pipelines Monitor basic latency, token usage, and cost metrics Collaborate with architects, seniors, and QA teams MustHave Skills Python - Core concepts: OOP, typing, modules, pytest/unittest, fixtures, basic async AWS Bedrock - Model invocation (Claude/Titan, etc.), Knowledge bases or retrieval integration, basic understanding of guardrails & access controls Generative AI - Prompting (system, few-shot), RAG types and approaches, Basic evaluation awareness, LangChain / LangGraph , Simple agent flows and routing DevOps Basics - Git, PRs, CI pipelines, Docker basics, artifacts Good to Have Vector DB exposure (OpenSearch, FAISS, Pinecone, etc.), Kubernetes awareness, ML basics (metrics, crossval, leakage awareness), Understand requirements clearly, Good communication and learning mindset & Team-oriented execution. Note: Apply only if you are available in Bangalore or ready to relocate . Experience with dotnet full stack and Gen ai is mandatory. Preferred candidate profile"
+  },
+  {
+    "jobId": "040726011030",
+    "title": "Software Engineer",
+    "companyName": "ASM JOBS",
+    "experienceText": "3-5 Yrs",
+    "salary": "Not disclosed",
+    "location": "Hybrid - Bengaluru",
+    "skills": [
+      "React.js",
+      "Angular",
+      "Python",
+      "Fast API",
+      "SQL",
+      "Software engineering",
+      "Software",
+      "API"
+    ],
+    "createdDate": "2026-07-04T07:24:11.161Z",
+    "portalUrl": "https://www.naukri.com/job-listings-software-engineer-asm-jobs-bengaluru-3-to-5-years-040726011030",
+    "description": "Role & responsibilities Design, develop, and deliver high-quality software solutions. Write clean, maintainable code following engineering standards. Leverage AI-assisted tools to improve development efficiency and quality. Develop and maintain automated tests and CI/CD practices. Participate in code reviews, design discussions, and technical collaboration. Monitor, troubleshoot, and optimize application performance. Solve technical issues and support continuous product improvements. Stay updated with emerging technologies and engineering best practices. Preferred candidate profile 3+ years of software engineering experience. Proficiency in Python, FastAPI, PostgreSQL, TypeScript, and REST APIs . Strong understanding of SDLC, coding standards, code reviews, testing, and version control. Experience with cloud platforms, CI/CD pipelines, and automated testing. Familiarity with Agile methodologies and tools like Jira and Confluence. Bachelor's degree in Computer Science or a related field (or equivalent experience)."
+  },
+  {
+    "jobId": "110326011953",
+    "title": "Gen AI Engineer",
+    "companyName": "ZeMoSo Technologies",
+    "experienceText": "4-9 Yrs",
+    "salary": "Not disclosed",
+    "location": "Hybrid - Hyderabad, Pune, Bengaluru",
+    "skills": [
+      "generative ai",
+      "Agentic Ai",
+      "Large Language Model",
+      "Vector Database",
+      "Retrieval Augmented Generation",
+      "Python",
+      "Languages",
+      "Large"
+    ],
+    "createdDate": "2026-07-07T18:57:50.337Z",
+    "portalUrl": "https://www.naukri.com/job-listings-gen-ai-engineer-zemoso-technologies-hyderabad-pune-bengaluru-4-to-9-years-110326011953",
+    "description": "We are looking for a Senior GenAI Engineer with strong core engineering foundations and hands-on experience in building and deploying GenAI solutions. This role is execution- and ownership-focused, responsible for delivering GenAI features end-to-end while mentoring junior engineers and handling ambiguous requirements.This position is part of our initial GenAI hiring phase, where we prioritize strong backend engineers who have recently built and shipped GenAI solutions. Experience Profile Overall experience: 4-6 years Core engineering background: Java / Node.js / Python / .NET GenAI experience: 1-2 years of hands-on, production-level experience Key Responsibilities GenAI Solution Development Build and deploy GenAI-powered features within real-world products. Design and implement RAG pipelines, including: Embeddings Vector databases Retrieval strategies Integrate GenAI capabilities with backend systems via APIs and services. System & Solution Ownership Own GenAI solutions end-to-end, from design to production rollout. Design RAG architectures and decide: Chunking strategies Retrieval approaches Handle ambiguous requirements and convert them into working solutions. Reliability, Quality & Performance Address latency, cost, and evaluation considerations in GenAI systems. Implement guardrails and safety mechanisms. Contribute to monitoring and basic operational readiness. Agentic AI Exposure Build or work with agent-based workflows, including: Multi-step reasoning flows Tool/function calling Orchestrated GenAI interactions Exposure to agent frameworks is a plus, but deep research is not expected. Mentoring & Collaboration Mentor junior engineers working on GenAI components. Review GenAI-related code and designs. Collaborate closely with backend, data, and product teams. Must-Have Skills Strong backend engineering experience in Java / Node.js / Python / .NET. Hands-on experience building GenAI applications in production. Experience with: RAG pipelines Vector databases LLM APIs Agentic AI Solid understanding of API design and backend integrations. Ability to reason about trade-offs in performance, cost, and reliability. Nice-to-Have Skills Familiarity with evaluation frameworks for GenAI. Exposure to cloud-native deployments. Experience mentoring junior engineers. Location Pune/Mumbai/Hyderabad/Bengaluru/Chennai (Hybrid)"
+  },
+  {
+    "jobId": "030726926449",
+    "title": "Custom Software Engineer",
+    "companyName": "Accenture",
+    "experienceText": "12-14 Yrs",
+    "salary": "Not disclosed",
+    "location": "Bengaluru",
+    "skills": [
+      "artificial intelligence",
+      "github",
+      "python",
+      "confluence",
+      "orchestration",
+      "data",
+      "amazon vpc",
+      "software testing"
+    ],
+    "createdDate": "2026-07-03T11:28:06.975Z",
+    "portalUrl": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-12-to-14-years-030726926449",
+    "description": "Project Role : Custom Software Engineer Project Role Description : Develop custom software solutions to design, code, and enhance components across systems or applications. Use modern frameworks and agile practices to deliver scalable, high-performing solutions tailored to specific business needs. Must have skills : AI & Data Solution Architecture Good to have skills : NA Minimum 15 year(s) of experience is required Educational Qualification : 15 years full time education Summary: Minimum 2 year experience is required in this role Technical lead for the entire program. This person owns all architecture decisions, the AI/ML strategy, and the platform design from Day 1 through enterprise scale. They will work alongside a small senior team and a SMEs to deliver something that does not exist anywhere in the organization today ?? a graph-native, agent-driven knowledge platform connecting every part of the engineering estate into a single query able intelligence layer. Responsibilities Own the full 9-layer architecture from connector ingestion through MCP Gateway to agent orchestration and the enterprise UI Lead all Architecture Decision Records (ADRs) and design reviews, ensuring alignment with s enterprise constraints and zero-trust security posture Design the LangGraph-based Core: the 13-node StateGraph, hybrid BM25+vector retrieval pipeline, context packer, and Bedrock model routing strategy Architect the MCP Gateway ?? the single enforcement point for all agent tool calls ?? including per-agent RBAC, rate limiting, token budget enforcement, and full audit trail Own the entity resolution architecture: blocking, matching, merge, and master index design across 9 heterogeneous source systems (GitHub, Confluence, ServiceNow, JIRA, CMDB, SonarQube, Dynatrace, REMC, RepoMapping) Own the Bedrock model strategy: Haiku vs Sonnet tiering, cross-region inference profiles, PII/PCI guardrails, and RAGAS evaluation pipeline Drive the tech stack approval process: present AWS services, open-source frameworks, and third-party MCP integrations to the architecture review board Mentor AI native engineers conduct code and design reviews set standards for observability (OTel/ADOT), testing, and idempotent a pipeline patterns Partner with the Product Owner to translate business use cases into architectural requirements across three pilot workstreams: AI Productivity, AI First Change, and AI First Run Define Phase 3 enterprise patterns: SPIFFE/SVID zero-trust mesh, multi-tenant graph isolation, and the longitudinal learning loop Required skills Deep expertise in LLM orchestration frameworks ?? LangGraph, LangChain, or equivalent can build multi-node stateful agents from scratch Hands-on AWS: ECS Fargate, Neptune Serverless, OpenSearch Serverless, Bedrock, ElastiCache, RDS, Secrets Manager, IAM/IRSA ?? not conceptual familiarity Graph abase design: OpenCypher, Neptune, entity-relationship modeling across heterogeneous sources Vector search and hybrid retrieval: embedding models, BM25, dense+sparse fusion, RAGAS evaluation Python, FastAPI, and production-grade async service design Security architecture: zero-trust networking, SPIFFE/SVID, mTLS, workload identity, PII/PCI guardrail design Knowledge graph and entity resolution: blocking, matching, survivorship, master a management OTel/ADOT end-to-end instrumentation and distributed tracing Terraform or AWS CDK for infrastructure-as-code at scale Ability to lead technical approval processes with enterprise architecture review boards Experience presenting complex technical strategy to executive and business stakeholders Qualification 15 years full time education"
+  },
+  {
+    "jobId": "080726933431",
+    "title": "AI Engineer",
+    "companyName": "Ecolab Global Services",
+    "experienceText": "1-5 Yrs",
+    "salary": "Not disclosed",
+    "location": "Bengaluru",
+    "skills": [
+      "Artificial Intelligence",
+      "Tensorflow",
+      "Predictive Modeling",
+      "Natural Language Processing",
+      "Neural Networks",
+      "Text Mining",
+      "Machine Learning",
+      "Deep Learning"
+    ],
+    "createdDate": "2026-07-08T12:51:25.351Z",
+    "portalUrl": "https://www.naukri.com/job-listings-ai-engineer-ecolab-global-services-private-limited-bengaluru-1-to-5-years-080726933431",
+    "description": "Job Characteristics: Independently design, implement, and deploy intelligent systems powered by large language models (LLMs), agent orchestration frameworks, and embedding-based retrieval solutions. This role blends hands-on engineering with solution thinking focusing on scalable workflows, cloud-native delivery, and real-world GenAI application integration. Education/Work Experience: Degree and 2-4 years experience. Independence Level/Reports to: Normally reports to AI Engineering Manager."
+  },
+  {
+    "jobId": "010426502010",
+    "title": "GenAI Engineer",
+    "companyName": "Coderound Ai",
+    "experienceText": "9-14 Yrs",
+    "salary": "Not disclosed",
+    "location": "Bengaluru",
+    "skills": [
+      "O2C",
+      "Usage",
+      "Transcription",
+      "SAAS",
+      "Billing",
+      "Revenue recognition",
+      "Management",
+      "Research"
+    ],
+    "createdDate": "2026-04-01T10:50:42.000Z",
+    "portalUrl": "https://www.naukri.com/job-listings-genai-engineer-coderound-ai-bengaluru-9-to-14-years-010426502010",
+    "description": "Agentic AI-native order-to-cash platform that automates billing, revenue recognition, and SaaS metrics in one unified systeM - Build and own CS Copilot a real-time assistant for customer success teams, spanning STT pipelines, live transcription, and LLM-powered suggestions - Build LLM-powered document understanding features extracting structured, reliable data from unstructured enterprise documents - Own AI feature UIs end-to-end you build the interface, not just the model integration layer - Design and maintain an eval framework define what working means for each AI feature and catch regressions before users do - Drive model selection and integration decisions choosing the right provider and approach for each use case, managing latency and cost - Own AI platform reliability observability, fallback behaviour, and graceful degradation when models fail - Work closely with product, customer success, and the full-stack engineer AI features only matter if they are usable and trusted by real users As a Senior GenAI Engineer, you will own the AI layer of our product building the features that make Zenskar intelligent. This is not a research role and not a prompt-engineering role. You will build production AI systems that enterprise clients depend on, which means reliability, observability, and rigorous evaluations matter as much as the AI capability itself. You own the full vertical the model, the pipeline, and the UI."
+  },
+  {
+    "jobId": "030726024114",
+    "title": "GenAI Architect",
+    "companyName": "Experis",
+    "experienceText": "7-12 Yrs",
+    "salary": "10-20 Lacs PA",
+    "location": "Hyderabad, Bengaluru",
+    "skills": [
+      "GenAI",
+      "Architecture",
+      "LangChain",
+      "RAG",
+      "Python",
+      "AWS Bedrock",
+      "GPT",
+      "Claude"
+    ],
+    "createdDate": "2026-07-03T10:32:16.202Z",
+    "portalUrl": "https://www.naukri.com/job-listings-genai-architect-experis-hyderabad-bengaluru-7-to-12-years-030726024114",
+    "description": "Role: GenAI Architect Experience: 6 - 12 Years Band: B3 Job Type: Permanent Location: Hyderabad / Bangalore Notice Period: Immediate Joiner Job Summary We are looking for a GenAI Architect to design, develop, and implement enterprise Generative AI solutions. The role involves building scalable AI architectures using Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Agentic AI, and cloud AI services. The candidate will be responsible for the complete AI lifecycle, from solution design to production deployment, while ensuring scalability, security, and performance. Key Responsibilities GenAI Architecture & Development Design end-to-end GenAI solution architecture aligned with business, security, and scalability requirements. Develop GenAI applications using LLMs such as GPT, Claude, Llama, and Mistral. Build and implement Retrieval-Augmented Generation (RAG) pipelines. Work with vector databases such as Pinecone, ChromaDB, FAISS, or Weaviate. Develop AI applications using Python libraries including LangChain, LangGraph, Streamlit, NumPy, Pandas, Scikit-learn, and Transformers. Implement prompt engineering techniques, including chain-of-thought prompting, tool calling, and guardrails. Develop backend APIs using FastAPI. Deploy and manage GenAI applications on AWS, Azure, or GCP using Docker and Kubernetes. Monitor, optimize, and maintain AI solutions in production. Software Testing Participate in software testing activities across different phases of the STLC. Work with test automation frameworks such as Selenium (Java/Python) and Playwright. Perform LLM evaluation and validation using frameworks such as EVALS and RAGAS for correctness, hallucination detection, reliability, and performance benchmarking. Documentation & Reporting Prepare and maintain solution architecture documents and technical designs. Maintain development documentation and implementation plans. Provide regular project status updates to stakeholders. Required Skills & Qualifications Bachelor's or Master's degree in Computer Science, Engineering, or a related field. 6 - 12 years of software development experience with strong proficiency in Python. Experience designing and developing Generative AI solutions. Hands-on experience with cloud AI platforms such as AWS Bedrock, Google Vertex AI, or Azure AI Foundry. Experience building RAG-based GenAI applications. Hands-on experience with vector databases such as Pinecone, ChromaDB, FAISS, or Weaviate. Experience with LangChain, LangGraph, Streamlit, Transformers, NumPy, Pandas, and Scikit-learn. Experience developing REST APIs using FastAPI. Knowledge of Docker and Kubernetes. Understanding of SDLC, STLC, Agile methodologies, and DevOps practices. Strong analytical, problem-solving, and communication skills. Good to Have Experience with ReactJS. Knowledge of Agentic AI frameworks and workflows."
+  },
+  {
+    "jobId": "080726927373",
+    "title": "AI Engineer",
+    "companyName": "Navgurukul",
+    "experienceText": "2-5 Yrs",
+    "salary": "Not disclosed",
+    "location": "Mumbai, Delhi / NCR, Bengaluru",
+    "skills": [
+      "AI Engineer",
+      "Prompt Engineering",
+      "PyTorch",
+      "LLMs",
+      "LangChain",
+      "Hugging Face",
+      "RAG",
+      "Large Language Models"
+    ],
+    "createdDate": "2026-07-08T10:00:56.467Z",
+    "portalUrl": "https://www.naukri.com/job-listings-ai-engineer-navgurukul-mumbai-delhi-ncr-bengaluru-2-to-5-years-080726927373",
+    "description": "AI Engineer | Full-time | Remote We''re looking for AI Engineers to design, build, and deploy AI-powered learning solutions at scale You''ll work on LLMs, NLP, prompt engineering, RAG pipelines, and production-grade AI systems while collaborating with product and engineering teams to create meaningful learning experiences This role is ideal for engineers passionate about applying AI to solve real-world education challenges Skills : - Python,Large Language Models,LLMs,PyTorch,TensorFlow,Hugging Face,Prompt Engineering,LangChain,RAG,Retrieval-Augmented Generation,NLP,GPT,BERT,FastAPI,Flask,Vector Databases,MLOps,Machine Learning,Deep Learning,Generative AI,AI,Machine Learning Engineer,LLM,Vector Database,AI Research,Mode Location - Mumbai, Delhi / NCR, Bengaluru , Kolkata, Chennai, Hyderabad, Ahmedabad, Pune,Remote (India) with up to 30% travel to NavGurukul campuses or Igatpuri HQ"
+  },
+  {
+    "jobId": "240626020936",
+    "title": "Python Developer - FastAPI/Flask (System Design & AWS)",
+    "companyName": "Wroots Global",
+    "experienceText": "6-11 Yrs",
+    "salary": "27.5-37.5 Lacs PA",
+    "location": "Hybrid - Bengaluru",
+    "skills": [
+      "Fast Api",
+      "AWS",
+      "Python",
+      "Flask",
+      "API",
+      "Python Development",
+      "System design",
+      "Development"
+    ],
+    "createdDate": "2026-06-24T09:13:48.152Z",
+    "portalUrl": "https://www.naukri.com/job-listings-python-developer-fastapi-flask-system-design-aws-wroots-global-bengaluru-6-to-11-years-240626020936",
+    "description": "Key Responsibilities Develop robust, scalable, and high-performance backend applications using Python. Build and maintain RESTful APIs and microservices using FastAPI and/or Flask . Participate in High-Level Design (HLD) and Low-Level Design (LLD) for distributed systems, caching, and messaging architectures. Design and deploy scalable cloud-based solutions on AWS or other cloud platforms. Implement automated testing using frameworks like PyTest or UnitTest. Work with both SQL and NoSQL databases, focusing on query optimization and performance. Manage CI/CD pipelines, Docker containers, and cloud-native application deployment. Collaborate effectively with cross-functional teams to resolve complex technical issues. Requirements & Preferred Skills Experience: 4 to 12 Years Education: Bachelors degree in Computer Science, Engineering, or a related field. Plus Point: Experience with Data Pipelines, ETL processes, and workflow orchestration tools like Apache Airflow . Plus Point: Prior domain experience in Healthcare / Payer industry requirements."
+  },
+  {
+    "jobId": "300626925877",
+    "title": "MLOps Engineer",
+    "companyName": "Infosys",
+    "experienceText": "2-3 Yrs",
+    "salary": "Not disclosed",
+    "location": "Bengaluru",
+    "skills": [
+      "engineering",
+      "Autocad",
+      "Production Engineering",
+      "Maintenance",
+      "Electricals",
+      "Design",
+      "Maintenance Engineering",
+      "Catia"
+    ],
+    "createdDate": "2026-06-30T11:15:34.910Z",
+    "portalUrl": "https://www.naukri.com/job-listings-mlops-engineer-infosys-limited-bengaluru-2-to-3-years-300626925877",
+    "description": "Educational Requirements Bachelor of Engineering Service Line Data Analytics Unit Responsibilities Strong Python programming Hands-on experience in Machine Learning workflows Experience with MLOps tools: MLflow / Kubeflow / Airflow / SageMaker / Vertex AI Knowledge of CI/CD tools (GitHub Actions, Jenkins, etc.) Experience deploying models using: Docker, REST APIs, Flask/FastAPI Understanding of: Model versioning, Experiment tracking, Model monitoring Additional Responsibilities: Experience with real-time inference systems Exposure to monitoring tools (Prometheus, Grafana) Knowledge of LLM deployment / RAG pipelines Technical and Professional Requirements: Exposure to cloud platforms (AWS / Azure / GCP) for ML deployment Knowledge of LLMOps / GenAI deployment pipelines Familiarity with: Feature stores, Data pipelines (Spark, Kafka) Experience with Kubernetes (basic deployment level) Preferred Skills: Analytics->Data Science Technology->AI-Data science->Data Science - Basic Technology->AI-Generative AI->Generative AI - Basic"
+  },
+  {
+    "jobId": "090626033508",
+    "title": "Hiring GenAI Engineer",
+    "companyName": "Tech Mahindra",
+    "experienceText": "7-12 Yrs",
+    "salary": "Not disclosed",
+    "location": "Hybrid - Kolkata, Pune, Bengaluru",
+    "skills": [
+      "Generative AI",
+      "Machine Learning",
+      "Python",
+      "Agentic AI",
+      "Langchain",
+      "Langgraph",
+      "RAG",
+      "LLM"
+    ],
+    "createdDate": "2026-06-09T14:14:52.061Z",
+    "portalUrl": "https://www.naukri.com/job-listings-hiring-genai-engineer-tech-mahindra-kolkata-pune-bengaluru-7-to-12-years-090626033508",
+    "description": "Key Responsibilities Agent Workflow Engineering Design multi-agent workflows using DAGs or state machines Implement reasoning patterns such as Chain-of-Thought Tool and API Integration Build tools for REST APIs, SQL queries, and enterprise systems (ERP, CRM, ITSM, contact centers) Enable safe and controlled tool execution Prompt and Reasoning Design Create system prompts, few-shot templates, and context injection strategies Perform prompt testing and optimization Memory Systems Implement short-term and long-term memory (vector-based) Optimize context usage Evaluation Systems Build evaluation pipelines including LLM-as-judge and deterministic tests Define success metrics for agent performance Technical Stack Must Have Strong Python skills Experience with at least one: LangChain, LlamaIndex, or Semantic Kernel Experience with LLM APIs (OpenAI, Claude, or similar) Solid understanding of prompt engineering, RAG, and API integration Good to Have LangGraph for stateful agents Tools such as Promptflow, Langfuse, or RAGAS Multi-agent frameworks (CrewAI, AutoGen"
+  },
+  {
+    "jobId": "080726500986",
+    "title": "AI Engineer",
+    "companyName": "Velodata Global",
+    "experienceText": "2-7 Yrs",
+    "salary": "Not disclosed",
+    "location": "Hubli, Mangaluru, Mysuru, Bengaluru, Belgaum",
+    "skills": [
+      "Backend",
+      "Coding",
+      "GCP",
+      "Machine learning",
+      "Cloud",
+      "Data structures",
+      "Deployment",
+      "Forecasting"
+    ],
+    "createdDate": "2026-07-08T11:01:11.000Z",
+    "portalUrl": "https://www.naukri.com/job-listings-ai-engineer-velodata-global-pvt-ltd-hubli-mangaluru-mysuru-bengaluru-belgaum-2-to-7-years-080726500986",
+    "description": "We have an immediate opening for the position of AI Engineer on a contract basis. We are looking for strong candidates with hands-on experience in both Generative AI and Classical Machine Learning . Please find the requirement details below: Position: AI Engineer Employment Type: Contract Contract Duration: 3 Months (Extendable based on project requirement and performance) Experience Required: 2+ Years Work Location: Remote Notice Period: Immediate Mandatory Skills: Strong experience in Generative AI concepts and implementations Hands-on experience with LLMs, Prompt Engineering, RAG, Fine-tuning, Embeddings, Vector Databases Solid experience in Classical Machine Learning algorithms such as Regression, Classification, Clustering, Forecasting, Recommendation Systems, NLP, etc. Strong coding skills in Python Experience with frameworks/tools such as TensorFlow, PyTorch, Scikit-learn, LangChain, OpenAI APIs Experience in model training, evaluation, deployment, and optimization Exposure to cloud platforms such as AWS / Azure / GCP is an added advantage Good understanding of data structures, APIs, and backend integration Strong communication and problem-solving skills Rate Card: 80K/Month If you have suitable candidates matching the above requirement, please share their updated profiles along with the following details: Total Experience Relevant Experience in GenAI Relevant Experience in Classical ML Current CTC / Expected Rate Current Location Disclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying."
+  },
+  {
+    "jobId": "080726500070",
+    "title": "AI Engineer",
+    "companyName": "Binocs",
+    "experienceText": "1-6 Yrs",
+    "salary": "Not disclosed",
+    "location": "Bengaluru",
+    "skills": [
+      "innovation",
+      "3d modeling",
+      "c#",
+      "algorithms",
+      "virtual reality",
+      "python",
+      "lld",
+      "texturing"
+    ],
+    "createdDate": "2026-07-08T05:50:32.000Z",
+    "portalUrl": "https://www.naukri.com/job-listings-ai-engineer-binocs-bengaluru-1-to-6-years-080726500070",
+    "description": "We seek a motivated, brilliant, and passionate AI Engineer who is excited about using AI to solve real-world problems and create impactful products. If you're someone who is never satisfied with the status quo, loves to challenge existing norms, and is passionate about AI, especially in the field of prompt engineering with Large Language Models (LLMs) like ChatGPT, we want you on our team. **Responsibilities:* - Spearhead the development and integration of AI technologies within our digital platform, focusing on LLMs like ChatGPT. - Work closely with the product and development teams to embed AI capabilities that enhance user experiences and business outcomes. - Innovate and implement prompt engineering techniques to refine and optimize interactions with LLMs. - Collaborate in High-Level Designs (HLDs) and Low-Level Designs (LLDs), ensuring AI solutions are scalable and robust. - Mentor and lead discussions on best practices in AI development, staying ahead of the curve in AI trends and technologies. - Ensure the reliability, security, and performance of AI implementations. - Dive into new AI domains, showing a willingness to explore and master emerging AI technologies. **Requirements:* - BE/BS/BTech/ME/MS/MTech in Computer Science, Engineering, or a related field from top-tier universities. - 1+ years of experience in AI development, with a specific focus on prompt engineering with LLMs like ChatGPT. - Demonstrated proficiency in programming languages relevant to AI development and a passion for coding. - Solid understanding of AI principles and machine learning models and the ability to apply them in creating impactful solutions. - Knowledge of deep learning for computer vision and/or NLP - Experience with cloud computing platforms (e. g., AWS, Azure, Google Cloud) and understanding of deploying AI solutions at scale. - Knowledge of DevOps practices for AI, including continuous integration and deployment (CI/CD) for AI models. **Good to have:* - Practical experience with microservices architecture and serverless computing. - Contributions to open-source projects or active engagement in AI development communities. - Experience in working with LLMs and AI technologies beyond prompt engineering. Disclaimer : This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying."
+  },
+  {
+    "jobId": "210526501190",
+    "title": "GenAI Engineer",
+    "companyName": "Altimetrik",
+    "experienceText": "2-5 Yrs",
+    "salary": "Not disclosed",
+    "location": "Bengaluru",
+    "skills": [
+      "algorithms",
+      "python",
+      "natural language processing",
+      "scikit-learn",
+      "neural networks",
+      "problem solving",
+      "engineering",
+      "machine learning"
+    ],
+    "createdDate": "2026-05-21T08:58:17.000Z",
+    "portalUrl": "https://www.naukri.com/job-listings-genai-engineer-altimetrik-corp-bengaluru-2-to-5-years-210526501190",
+    "description": "We are looking for a highly skilled and experienced GenAI Engineer to join our team at Altimetrik Corp. The ideal candidate will have a strong background in AI engineering and be able to work on complex projects. Roles and Responsibility Design, develop, and deploy AI models and algorithms to solve complex problems. Collaborate with cross-functional teams to identify business needs and develop solutions. Develop and maintain large-scale data pipelines and architectures. Work on natural language processing and computer vision tasks. Participate in code reviews and improve the overall quality of the codebase. Stay updated with industry trends and advancements in AI technology. Job Requirements Strong proficiency in programming languages such as Python or Java. Experience with deep learning frameworks like TensorFlow or PyTorch. Knowledge of cloud platforms such as AWS or Google Cloud. Familiarity with agile development methodologies and version control systems. Excellent problem-solving skills and attention to detail. Ability to work collaboratively in a team environment. Additional Info The company has identified an internal candidate for this role. Disclaimer : This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying."
+  },
+  {
+    "jobId": "300626500593",
+    "title": "Software engineer",
+    "companyName": "Orange",
+    "experienceText": "0-2 Yrs",
+    "salary": "Not disclosed",
+    "location": "Bengaluru",
+    "skills": [
+      "Telecom",
+      "Manager Quality Assurance",
+      "LINQ",
+      "Coding",
+      "MySQL",
+      "Agile",
+      "Presales",
+      "MVC"
+    ],
+    "createdDate": "2026-06-30T07:44:39.000Z",
+    "portalUrl": "https://www.naukri.com/job-listings-software-engineer-orange-bengaluru-0-to-2-years-300626500593",
+    "description": "About us Join us at Orange Business! We are a network and digital integrator that understands the entire value chain of the digital world, freeing our customers to focus on the strategic initiatives that shape their business. Every day, you will collaborate with a team dedicated to providing consistent, sustainable global solutions, no matter where our customers operate. With over 30,000 employees across Asia, the Americas, Africa, and Europe, we offer a dynamic environment to develop and perfect your skills in a field filled with exciting challenges and opportunities. About the role We are looking for a dynamic and motivated Software Engineer to join our team and contribute to building next-generation cloud-native, API-first, microservices-driven platforms. This role is ideal for someone passionate about full-stack development and eager to learn and grow their skills in a fast-paced Agile environment leading the learn by doing principle. You will work alongside experienced engineers and systems experts to develop scalable, secure, and intelligent CPQ (Configure, Price, Quote) solutions that support our sales and pre-sales channels. The ideal candidate thrives at the intersection of complex distributed systems, cutting-edge frameworks, and enterprise-grade architectures, bringing both technical depth and creative innovation to deliver world-class digital experiences. In our fast-paced, Agile-first environment, you won t just build software you ll define the future of intelligent platforms. Why This Role Matters: This role offers an exciting opportunity to contribute to a strategic transformation initiative for CPQ Transformation. As a Software Engineer, you will support the innovation and development of next-generation telco CPQ solutions that redefine how products are conceived, configured, quoted, and sold. By applying your growing technical skills and problem-solving mindset, you will help build modern, intelligent, light weight, intuitive and user-friendly platforms that aim to set new standards in performance and usability. Every task you undertake will contribute to accelerating revenue growth, enhancing customer satisfaction, and supporting a sustainable competitive advantage. This is your chance to not only develop software but also to be part of reshaping the future of the telecom industry. About you Job Description Mission To assist in the design, development, and deployment of next-generation cloud-native platforms that are AI/ML-powered, API-first, and microservices-driven, helping the organization deliver innovative digital solutions. In this role, you will support the transformation of legacy systems into modern, intelligent ecosystems by contributing to the integration of advanced machine learning models into production-ready platforms. You will be part of a team that fosters technical excellence, agility, and continuous innovation. The mission is to help accelerate business growth, improve operational efficiency, and enhance competitive advantage by building scalable, secure, and future-ready systems that push the boundaries of what s possible. Activities and Responsibilities: Assist in the development and refactoring of Telco CPQ systems using one or more backend frameworks such as .NET 8+, C# 12, ASP.NET Core MVC, Web API, Entity Framework Core, and LINQ, JAVA Springboot, Quarkus to improve code quality and maintainability. Support front-end development using one or more frameworks such as Blazor, React, Angular, and Vue/Nuxt.js to create modular and user-friendly interfaces. Collaborate with senior developers to implement microservices and API-first designs using recommended design patterns and architectural strategy. Participate in cloud-native deployments using Docker and Kubernetes under guidance. Collaborate with senior engineers to integrate AI/ML components and embed machine learning models into CPQ workflows, enhancing platform intelligence. Contribute to writing automated tests using frameworks like Playwright and Robot Framework to ensure zero touch software quality assurance. Assist in developing Python-based APIs using FastAPI framework for AI/ML services. Support creation and maintenance of DevOps pipelines for continuous integration and delivery. Identify opportunities for automation and adoption of generative AI technologies to enhance business processes. Work with various databases including MongoDB, MySQL, GraphDB, VectorDB and PostgreSQL to support application data needs. Assist in building and maintaining data pipelines to support real-time analytics and AI workloads. Learn and apply best practices in system design to build performant, scalable, resilient, secure, and highly available systems. Navigate ambiguity and complexity to propose smart, practical solutions for complex business challenges. Understand and ensure technology and tooling adoption aligns with existing enterprise architecture (EA) guardrails. Work closely with cross-functional teams to understand requirements and deliver solutions aligned with business goals. Continuously improve coding skills and technical knowledge through mentorship and training. Key Skills, Knowledge and Abilities Technical Expertise: Programming Languages Frameworks: .NET 8+, C# 12, ASP.NET Core MVC, Web API, Entity Framework Core, LINQ Front-end: Blazor, React, Angular, Vue.js / Nuxt.js Python with FastAPI framework Microservices architecture, API-first design (REST, gRPC) Databases: MongoDB, MySQL, PostgreSQL, GraphDB, VectorDB etc - basically can work on both NoSQL and relational databases Cloud DevOps: Cloud-native technologies with Azure, AWS, GCP Containerization with Docker and orchestration using Kubernetes CI/CD pipeline creation and maintenance using Azure DevOps, GitHub Actions AI/ML Deep Learning: Basic understanding of AI, Machine Learning, and Deep Learning concepts Familiarity with common ML algorithms such as Linear Regression, Random Forest,XGBoost etc. Exposure to integrating AI/ML models and Large Language Models (GPTx, Claudex,Geminix) Ability to work with code assist tools like GitHub CoPilot, KiloCode Understanding of prompt engineering, LLM proxies, MCP Servers, and agentic workflows Testing Automation: Basic Experience or exposure to automation testing frameworks such as Playwright and Robot Framework Understanding of Test-Driven Development (TDD) and Behaviour-Driven Development (BDD) principles Design Patterns Software Architecture Principles: Knowledge of common design patterns and various data structure algorithms Understanding of various microservices architecture patterns Basic understanding of designing scalable, resilient, secure, and highly available systems Awareness of enterprise architecture guardrails and ensuring technology adoption compliance Personal Attributes Demonstrates strong analytical and problem-solving abilities with a proactive approach to overcoming challenges in fast-paced, Agile environments. Excellent interpersonal and communication skills, enabling effective collaboration with cross-functional teams and stakeholders at all levels. Proven ability to manage multiple priorities efficiently, ensuring timely delivery of high-quality work under pressure. Highly motivated and passionate about driving digital transformation initiatives and contributing innovative solutions that add tangible business value. Eligibility Criteria Must Have: Bachelor s/master s degree in computer science, Engineering, or related field. 0-2 years of experience in software development or internships/projects demonstrating full-stack development skills Basic hands-on experience or academic projects involving one or more in full stack tech across .NET Core, C#, Python with Fast API framework, as well as one or more of the following front-end frameworks such as Angular, React, Vue.js etc Familiarity with cloud-native concepts and containerization is a plus Passion for AI/ML and interest in integrating intelligent features into software solutions Excellent communication, negotiation, and stakeholder management skills to bridge technical depth with business outcomes. Proven ability to design cost-effective, scalable AI-driven engineering solutions that balance innovation with operational efficiency. Good to Have: Basic knowledge and understanding of various Agile Wow-Scrum, XP, Kanban, SAFE etc Basic understanding or familiarity with collaboration and delivery tools like Jira, Confluence, Azure DevOps, GitHub Actions. Basic understanding of data engineering /pipeline tools (Spark, Kafka, Airflow) and cloud-native data platforms for enterprise grade ML workloads. Understanding of ethical AI practices-responsible AI, bias mitigation, and responsible AI deployment in enterprise contexts. Job Skills and Proficiency Level Skills/Competency Proficiency Level Hands on Proficiency in one or more of the following full stack tech such as .NET CORE technologies - .NET 8+, C# 12, ASP.NET Core MVC, Web API, Entity Framework Core, LINQ, gRPC, SignalR, Python and Fast API framework, Angular, React or Vue.js in front end frameworks Intermediate Understanding of one or more cloud-native platforms (AWS, Azure, GCP) for infrastructure and deployment Basic Fundamental understanding of microservices architecture and containerization (Docker, Kubernetes), and API first design (REST/SOAP) Basic Understanding of building and deploying AI/ML /DL workloads, including Large Language Models (LLMs), RAG, CAG, vector Search, MCP servers, prompt engineering building and deploying ML and conversational agents, agentic workflows on Cloud Intermediate Understanding and experience on multiple database technologies across both Relational and Non-Relational DBMS (MongoDB, MySQL, PostGres, VectorDB etc) Intermediate Knowledge on test automation and quality assurance frameworks (TDD/BDD and tools like Robot, TestNG, Playwright etc) Basic Knowledge on system design and DSA skills for building performant, scalable, highly available, reliable, and secure applications. Intermediate Knowledge on one or more S/W development methodologies like Agile Scrum, SAFe WoW ) Basic Effective communication, Excellent problem-solving and decision-making skills Intermediate Adaptability in dynamic, Agile, fast-paced, multi-cultural international environment Intermediate You bring rigor, passion for challenges, and determination. You seek the opportunity to expand your expertise, achieve your goals, and thrive. What we offer Global Opportunities: Work in multi-national teams with opportunity to collaborate with colleagues and customers from all over the world. Flexible Work Environment: Flexible working hours and possibility to combine work from office and home (hybrid ways of working). Professional Development: training programs and upskilling/re-skilling opportunities. Career Growth: Internal growth and mobility opportunities within Orange. Caring and Daring Culture: Health and well-being programs and benefits, diversity inclusion initiatives, CSR and employee connect events. Reward Programs: Employee Referral Program, Change Maker Awards. Only your skills matter Regardless of your age, gender identity, race, ethnic origin, religion/belief, sexual orientation, marital status, neuroatypia, disability, veteran status or appearance, we encourage diversity within our teams because it is a strength for the collective and a vector of innovation. Orange Group is a disabled-friendly company and equal opportunity employer: dont hesitate to tell us about your specific needs. Disclaimer : This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying."
+  },
+  {
+    "jobId": "080726030618",
+    "title": "Artificial Intelligence Engineer",
+    "companyName": "Black And White Business Solutions",
+    "experienceText": "3-8 Yrs",
+    "salary": "Not disclosed",
+    "location": "Hyderabad, Chennai, Bengaluru",
+    "skills": [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Generative Artificial Intelligence",
+      "Python",
+      "Retrieval Augmented Generation",
+      "Generation",
+      "Machine",
+      "Intelligence"
+    ],
+    "createdDate": "2026-07-08T11:40:20.958Z",
+    "portalUrl": "https://www.naukri.com/job-listings-artificial-intelligence-engineer-black-and-white-business-solutions-hyderabad-chennai-bengaluru-3-to-8-years-080726030618",
+    "description": "Hiring for One of the topmost MNC!! ROLE: AI Engineer Exp: 3 to 8 YRS Location: Hyderabad, Chennai, Kolkata, Pune, Bengaluru Work mode: 5 Days work from office Notice Period: 0-60 Days Only Job Summary We are seeking a skilled AI Engineer with hands-on experience in Generative AI and Python to design, develop, and deploy AI-powered applications. The ideal candidate will have expertise in Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), prompt engineering, and modern AI frameworks. You will work closely with cross-functional teams to build scalable AI solutions that address real-world business challenges. Key Responsibilities: Design, develop, and deploy Generative AI applications using Python. Build AI solutions leveraging Large Language Models (LLMs) such as GPT, Llama, Gemini, or Claude. Develop and optimize Retrieval-Augmented Generation (RAG) pipelines. Create effective prompts and evaluate model performance. Integrate AI models with applications using APIs and frameworks. Work with vector databases for semantic search and knowledge retrieval. Fine-tune, evaluate, and optimize AI models for performance and scalability. Collaborate with data scientists, software engineers, and product teams to deliver AI-driven solutions. Implement best practices for AI model deployment, monitoring, and security. Stay current with emerging AI technologies and industry trends. Required Skills: Strong proficiency in Python programming. Hands-on experience with Generative AI and Large Language Models (LLMs). Experience with LangChain, LlamaIndex, Hugging Face Transformers, or similar frameworks. Knowledge of Retrieval-Augmented Generation (RAG). Experience with vector databases such as Pinecone, FAISS, ChromaDB, or Milvus. Familiarity with REST APIs and AI model integration. Understanding of prompt engineering and model evaluation. Experience with Git and version control. Strong analytical, problem-solving, and communication skills. ----- Thanks & Regards Nikhil C IT Staffing Analyst Black and White Business Solutions Pvt.Ltd. Bangalore,Karnataka,India. Direct Number:8067432494 Nikhil.C@blackwhite.in|www.blackwhite.in"
+  },
+  {
+    "jobId": "250626942058",
+    "title": "Software Engineer - Finance",
+    "companyName": "Hungry Bird It Consulting Services",
+    "experienceText": "2-7 Yrs",
+    "salary": "Not disclosed",
+    "location": "Bengaluru",
+    "skills": [
+      "Python",
+      "GitHub",
+      "OpenTelemetry",
+      "amazon web services",
+      "Microservices",
+      "TypeScript",
+      "REST API",
+      "GitHub Actions"
+    ],
+    "createdDate": "2026-06-25T13:21:12.516Z",
+    "portalUrl": "https://www.naukri.com/job-listings-software-engineer-finance-hungry-bird-it-consulting-services-private-limited-bengaluru-2-to-7-years-250626942058",
+    "description": "About the Role We are looking for a skilled Software Engineer to join our Finance Engineering team. You will design, build, and maintain microservices and applications that power key financial workflows. This role is ideal for engineers with a solid backend foundation, familiarity with frontend technologies, and experience or interest in financial systems. You will work across the stack and collaborate closely with product managers, DevOps, and other engineers to build resilient, scalable systems using modern cloud-native tools and best practices. Responsibilities Core Responsibilities: Design and own microservices within the financial domain using Python and FastAPI Implement robust unit, integration, and E2E testing strategies Work with GraphQL and REST APIs to integrate external/internal services Build secure, scalable backend systems deployed on AWS using Terraform , Docker , and Kubernetes Collaborate with DevOps to enhance CI/CD pipelines using GitHub Actions Monitor system health and performance using OpenTelemetry or equivalent observability tools Mentor junior engineers and contribute to code reviews and system design discussions Translate finance-specific requirements into technical solutions with product and stakeholders For Less Experienced Engineers: Consume and integrate GraphQL/REST APIs into backend and frontend features Write basic unit tests and learn to extend test coverage under mentorship Work with Git, GitHub, and follow structured GitHub workflow practices Pair with senior engineers to gain exposure to Kubernetes, Argo CD , and financial systems Continuously develop skills across backend and cloud technologies Tech Stack Languages: Python (FastAPI), TypeScript, JavaScript, Node.js Frontend: React (basic usage) APIs: GraphQL, REST Cloud & Infra: AWS, Docker, Terraform, Kubernetes, Argo CD CI/CD & Observability: GitHub Actions, OpenTelemetry Version Control: Git, GitHub Minimum Qualifications: Solid programming skills in Python ; familiarity with TypeScript/JavaScript , Node.js , React Experience consuming REST and/or GraphQL APIs Proficient with Git and common GitHub workflows Familiarity with AWS and Docker Exposure to CI/CD and testing best practices Strong problem-solving skills and attention to detail Ability to work in a collaborative, fast-paced environment Preferred for Senior Candidates: Experience designing and owning microservices Strong background in unit, integration, and E2E testing Hands-on with AWS , Terraform , Kubernetes , and Argo CD Experience with GitHub Actions , OpenTelemetry , and system monitoring Previous experience working in the financial industry or on financial systems Track record of mentoring engineers and driving technical initiatives Nice to Have Experience with event-driven architecture or message brokers (e.g., Kafka, SQS) Domain expertise in accounting, payments, or reconciliation workflows Contributions to open-source or finance tech communities"
+  },
+  {
+    "jobId": "060126500694",
+    "title": "GenAI Engineer",
+    "companyName": "GLOINNT ",
+    "experienceText": "2-6 Yrs",
+    "salary": "Not disclosed",
+    "location": "Bengaluru",
+    "skills": [
+      "System architecture",
+      "Computer vision",
+      "C++",
+      "GCP",
+      "Neural networks",
+      "Analytical",
+      "Machine learning",
+      "Monitoring"
+    ],
+    "createdDate": "2026-01-06T09:27:14.000Z",
+    "portalUrl": "https://www.naukri.com/job-listings-genai-engineer-gloinnt-bengaluru-2-to-6-years-060126500694",
+    "description": "Mandatory Skills- AI/ML, Python, GENAI and lists mentioned in JD Qualification Required- B.Sc/ M.Sc in Computer Vision, ML, Statistics Core Technical Skills Programming: Python (essential), R, Java. Math & Stats: Linear Algebra, Calculus, Probability, Statistics. Data Handling: Pandas, NumPy for data manipulation; SQL for databases. ML/DL Fundamentals: Supervised/Unsupervised Learning, Neural Networks (CNNs, RNNs, Transformers). AI/GenAI Specifics: Generative Models (GANs, VAEs), Large Language Models (LLMs), Prompt Engineering. Frameworks: TensorFlow, PyTorch, Keras, Hugging Face. NLP: SpaCy, NLTK, language models. MLOps & Deployment: Docker, Kubernetes, Cloud (AWS, Azure, GCP), CI/CD, Model Monitoring. Tools: Git (Version Control), Matplotlib/Seaborn (Visualization). Core Concepts & Methodologies Algorithm Design: Developing efficient AI algorithms. Data Preprocessing: Cleaning, preparing, and augmenting large datasets. Model Training & Optimization: Hyperparameter tuning, cross-validation. Software Engineering: Agile/Scrum, clean code, system architecture. Essential Soft Skills Problem Solving: Critical thinking to build innovative solutions. Communication: Explaining complex AI concepts to diverse audiences. Collaboration: Working in cross-functional teams. Adaptability: Staying current with rapidly evolving AI research. Key Platforms/Tools Cloud: AWS SageMaker, Azure ML, Google AI Platform. GenAI Libraries: LangChain, LlamaIndex etc Skill Sets Requirement: GenAI, Machine Learning , Applied Machine Learning, Machine Learning Operations, Computer Vision, Prompt Engineering Deep Learning , Reinforcement Learning, Supervised Learning , Artificial Neural Networks, PyTorch, Retrieval-Augmented Generation Big Data, AI Literacy, Programming in Python, R, Scala, C++, CUDA, SQL, Statistics , AI Tools, Analytical Thinking"
+  },
+  {
+    "jobId": "080726025178",
+    "title": "Artificial Intelligence Engineer",
+    "companyName": "Black And White Business Solutions",
+    "experienceText": "3-8 Yrs",
+    "salary": "Not disclosed",
+    "location": "Hyderabad, Chennai, Bengaluru",
+    "skills": [
+      "RAG",
+      "LLM",
+      "Python",
+      "Artificial Intelligence",
+      "Intelligence"
+    ],
+    "createdDate": "2026-07-08T09:22:28.762Z",
+    "portalUrl": "https://www.naukri.com/job-listings-artificial-intelligence-engineer-black-and-white-business-solutions-hyderabad-chennai-bengaluru-3-to-8-years-080726025178",
+    "description": "HIRING FOR ONE OF THE MOST PRESTIGIOUS COMPANIES.... Job Title: AI Engineer Experience: 3 - 10 Years Location: Bangalore, Kochi, Chennai, Hyderabad, Pune, Delhi Work Mode: Work From Office (5 Days/Week) Interview Mode: Virtual Interview 18 July Notice Period: 0\u201390 Days & Immediate Joiners Preferred Key Skills Python AI/ML Generative AI LLMs RAG Agentic AI LangChain / LangGraph Prompt Engineering Vector Databases (FAISS, Pinecone, ChromaDB) OpenAI / Claude / Gemini APIs REST APIs Git Azure / AWS (Preferred) Roles & Responsibilities Design, develop, and deploy AI/GenAI solutions. Build RAG and Agentic AI applications using LLMs. Integrate AI models with enterprise applications and APIs. Optimize prompts, embeddings, and vector search. Collaborate with cross-functional teams to deliver scalable AI solutions. Test, troubleshoot, and maintain AI applications."
+  },
+  {
+    "jobId": "270126502020",
+    "title": "GenAI Engineer",
+    "companyName": "Saarthee",
+    "experienceText": "4-12 Yrs",
+    "salary": "Not disclosed",
+    "location": "Bengaluru",
+    "skills": [
+      "data science",
+      "Consulting",
+      "Machine learning",
+      "Cloud",
+      "Programming",
+      "Natural language processing",
+      "AWS",
+      "Project execution"
+    ],
+    "createdDate": "2026-01-27T09:36:30.000Z",
+    "portalUrl": "https://www.naukri.com/job-listings-genai-engineer-saarthee-bengaluru-4-to-12-years-270126502020",
+    "description": "About Saarthee: Saarthee is a Global Strategy, Analytics, Technology and AI consulting company, where our passion for helping others fuels our approach and our products and solutions. We are a onestop shop for all things data and analytics. Unlike other analytics consulting firms that are technology or platform specific, Saarthee s holistic and tool agnostic approach is unique in the marketplace. Our Consulting Value Chain framework meets our customers where they are in their data journey. Our diverse and global team work with one objective in mind: Our Customers Success. At Saarthee, we are passionate about guiding organizations towards insights fueled success. That s why we call ourselves Saarthee inspired by the Sanskrit word Saarthi , which means charioteer, trusted guide, or companion. Cofounded in 2015 by Mrinal Prasad and Shikha Miglani, Saarthee already encompasses all the components of Data Analytics consulting. Saarthee is based out of Philadelphia, USA with office in UK and India Position Summary: We are seeking a highly skilled Gen AI Engineer with a strong background in Natural Language Processing (NLP), model fine-tuning, deployment and evaluation. The ideal candidate possess hands on experience with Python and cloud platforms (Azure, AWS) along with familiarity with various AI frameworks and tools like Langchain, PyTorch, SpaCy. Role and Responsibilities: Model Fine Tuning & Training: Finetune Large Language Models (LLMs) to optimize their performance for specific tasks and improve overall model accuracy. Model Deployment: Deploy generative AI models into production environments using cloud platforms(Azure, AWS) and containerization technologies such as Docker. Cloud Integration: Design and implement end-to-end AI solutions using services from Azure or AWS Marketplace, including but not limited to Cognitive Services, Object Storage, API Management (APIM), and App Services. NLP & Search Solutions: Implement NLP based solutions and develop indexing/search capabilities, with in-depth experience in at least one indexing systems. API Development: Build and maintain RESTful APIs using frameworks like Flask or Fast API to serve AI models and integrate them with external systems. LLM Evaluation & Agentic AI: Evaluate the performance of LLMs for various use cases and explore the potential of Agentic AI to improve system efficiency. Continuous Learning & Research: Stay up-to-date with the latest advancements in Generative AI, NLP and related fields and incorporate these advancements into development process. Requirements: Education: Bachelors or Masters degree in computer science, Data Science, or a related field. Relevant certifications in AI, machine learning, or data science are a plus. Technical Skills: Strong programming skills in languages like Python. Proficiency in AI Frameworks and Tools such as LangChain, LangGraph, PyTorch, DSPy, SpaCy. Experience with web frameworks like Flask, Fast API. Experience in containerization tools like Docker. Proficiency in cloud platforms such as AWS, Azure. Experience with at least one Indexer. Additional Skills: MCP, API Development, LLM Evaluation, Agentic AI. What We Offer: Bootstrapped and financially stable with high pre-money evaluation. Above-industry remunerations. Additional compensation tied to Renewal and Pilot Project Execution. Additional lucrative business development compensation. Firm-building opportunities that offer a stage for holistic professional development, growth, and branding. An empathetic, excellence-driven, and result-oriented organization that believes in mentoring and growing teams with a constant emphasis on learning."
+  },
+  {
+    "jobId": "250626941983",
+    "title": "Software Engineer - Orders",
+    "companyName": "Hungry Bird It Consulting Services",
+    "experienceText": "2-7 Yrs",
+    "salary": "Not disclosed",
+    "location": "Bengaluru",
+    "skills": [
+      "Backend Engineer",
+      "Cloud Engineer",
+      "Scalable Systems",
+      "Cloud-native",
+      "OpenTelemetry",
+      "Microservices",
+      "TypeScript",
+      "REST API"
+    ],
+    "createdDate": "2026-06-25T13:20:42.272Z",
+    "portalUrl": "https://www.naukri.com/job-listings-software-engineer-orders-hungry-bird-it-consulting-services-private-limited-bengaluru-2-to-7-years-250626941983",
+    "description": "About the Role We are seeking skilled Engineers (Junior and Senior levels) to join our growing Order Engineering team. You will be part of building and scaling our next-generation order processing platform, leveraging modern backend technologies and cloud-native infrastructure. Ideal candidates are passionate about clean code, scalable architecture, and solving real-world problems with technology. Responsibilities Junior Engineer: Implement backend features and services using Python and FastAPI Integrate with GraphQL/REST APIs and support frontend teams using TypeScript/React Write clean, testable code and participate in code reviews Collaborate with DevOps to deploy services to AWS using Docker and Terraform Debug, monitor, and optimize system performance with guidance Learn and contribute to CI/CD (GitHub Actions) and Kubernetes/Argo CD workflows Work with Git and follow agile development practices Senior Engineer: Architect and implement scalable services with Python , FastAPI , and GraphQL/REST Drive API design, domain modeling, and system scalability for the order domain Lead code reviews and mentor junior developers Own CI/CD pipelines ( GitHub Actions ) and drive observability using OpenTelemetry Optimize cloud deployments with AWS , Terraform , and Kubernetes/Argo CD Collaborate cross-functionally with product, frontend, and QA teams Champion engineering best practices and contribute to technical strategy Tech Stack Languages: Python (FastAPI), TypeScript, JavaScript (Node.js, React) APIs: REST, GraphQL Infra: AWS, Docker, Terraform, Kubernetes, Argo CD CI/CD & Observability: GitHub Actions, OpenTelemetry Version Control: Git, GitHub Requirements Junior Engineer: 1-2 years experience in software development (internships count) Strong foundation in Python ; basic knowledge of TypeScript/JavaScript , React , and Node.js Familiarity with AWS , Docker , and Git Willingness to learn Kubernetes/Argo CD , GitHub Actions , and cloud-native deployment Senior Engineer: 5+ years of backend development experience with production systems Proficient in Python and modern API development (FastAPI, REST/GraphQL) Strong experience with cloud (preferably AWS), infrastructure-as-code (Terraform) Hands-on experience with CI/CD , Kubernetes , and observability Ability to lead projects, mentor team members, and own delivery end-to-end Nice to Have Prior experience in order systems , e-commerce , or financial services Contributions to open-source or tech blogs Familiarity with event-driven architectures or message queues (e.g., Kafka, SQS)"
+  },
+  {
+    "jobId": "080726023130",
+    "title": "AI Engineer - Generative AI, LLM & MLOps",
+    "companyName": "Tecnoprism",
+    "experienceText": "5-10 Yrs",
+    "salary": "Not disclosed",
+    "location": "Bengaluru",
+    "skills": [
+      "generative ai",
+      "MLflow",
+      "Data Science",
+      "MLOps",
+      "Python",
+      "LLMOps",
+      "Ci/Cd",
+      "Spring AI integration"
+    ],
+    "createdDate": "2026-07-08T08:40:24.228Z",
+    "portalUrl": "https://www.naukri.com/job-listings-ai-engineer-generative-ai-llm-mlops-tecnoprism-bengaluru-5-to-10-years-080726023130",
+    "description": "Key Responsibilities Design, develop, and deploy machine learning, statistical, deep learning, and Generative AI models for enterprise use cases. Perform data exploration, feature engineering, model training, evaluation, and optimization on structured and unstructured datasets. Build predictive, prescriptive, and descriptive analytics solutions aligned with business objectives. Develop and fine-tune AI/ML models including classical ML, Deep Learning, NLP, Time-Series Forecasting, and Large Language Models (LLMs). Design and implement Retrieval-Augmented Generation (RAG) pipelines using enterprise knowledge sources and Vector Databases. Build reusable Prompt Templates and Prompt Engineering strategies for enterprise AI applications. Apply Anthropic Constitutional AI principles to develop safe, reliable, and responsible AI applications. Collaborate with Data Engineering and Platform teams to productionize models using MLOps and LLMOps best practices. Develop AI experimentation, evaluation, and benchmarking frameworks using MLflow and enterprise AI evaluation methodologies."
+  },
+  {
+    "jobId": "080626912452",
+    "title": "GenAI Engineering Professional",
+    "companyName": "Synechron",
+    "experienceText": "4-9 Yrs",
+    "salary": "Not disclosed",
+    "location": "Bengaluru",
+    "skills": [
+      "Compliance",
+      "Tensorflow",
+      "Azure",
+      "Architecture",
+      "Use Cases",
+      "Feature Engineering",
+      "Ai",
+      "Deep Learning"
+    ],
+    "createdDate": "2026-06-08T09:54:09.465Z",
+    "portalUrl": "https://www.naukri.com/job-listings-genai-engineering-professional-synechron-technologies-pvt-ltd-bengaluru-4-to-9-years-080626912452",
+    "description": "Job Summary Synechron is seeking a seasoned Gen AI Engineer to lead the development and deployment of agentic AI solutions supporting enterprise business processes. This role involves designing, fine-tuning, and implementing large language models (LLMs), retrieval-augmented generation (RAG) systems, and multimodal agents, with a focus on delivery, performance, and operational security. The ideal candidate will leverage extensive experience in Python, cloud platforms, and AI frameworks, collaborating across teams to innovate and provide scalable, secure AI solutions that support business growth. Software Requirements Required Software Proficiency: Python (latest stable version, e.g., Python 3.8+) extensive hands-on experience supporting training, fine-tuning, and inference of large AI models (supporting 510 years) AI Frameworks: PyTorch, TensorFlow proven expertise in training, deploying, and optimizing deep learning models supporting generative and multimodal capabilities Large Language Models: GPT, Claude, Llama, Gemini, or similar experienced in prompt engineering, fine-tuning, and deployment support (supporting 3+ years) Cloud Platforms: AWS, Azure, or GCP experience deploying and managing scalable AI models supporting enterprise solutions (preferred support, 3+ years) Model orchestration management: MLflow, Kubeflow supporting model lifecycle, versioning, and monitoring (preferred support) Data processing: Pandas, NumPy supporting data preparation and feature engineering support Preferred Software Skills: AI model evaluation and bias mitigation tools supporting model fairness and performance assessment MLOps pipelines supporting continuous deployment, retraining, and automation support (Kubeflow, TFX, or similar) Multi-modal processing frameworks supporting text, images, and audio inputs (preferred) Overall Responsibilities Lead the design, training, and deployment of large language models and multimodal agents supporting enterprise automation and insights Develop scalable AI pipelines supporting real-time inference, retraining, and model monitoring in cloud environments Collaborate with data scientists, platform engineers, and business stakeholders to translate use cases into operational AI systems supporting automation and decision support Support prompt engineering, model evaluation, bias detection, and performance tuning for operational reliability and fairness Automate deployment, versioning, and monitoring workflows supporting MLOps and responsible AI standards Conduct model validation, interpretability checks, and security assessments supporting compliance in regulated environments Support enterprise data pipelines supporting multimodal, retrieval-augmented, and knowledge-based AI systems supporting operational transparency Document model architecture, training, tuning, deployment procedures, and operational metrics supporting audit and compliance regimes Technical Skills (By Category) Languages Frameworks (Essential): Python supporting large-scale model training, fine-tuning, and scripting for automation PyTorch and TensorFlow supporting deep learning model development and deployment Supporting libraries: Hugging Face Transformers, LangChain, support for RAG architecture and plugin integration Data Model Management: Pandas, NumPy supporting data preparation, feature engineering, and validation Model versioning tools: MLflow, Kubeflow supporting lifecycle management and deployment support Cloud Infrastructure: AWS, Azure, or GCP supporting scalable deployment and inference in enterprise settings (preferred) Container orchestration support: Docker, Kubernetes supporting scalable, cloud-native AI systems Model Evaluation Monitoring: Tools supporting bias detection, fairness assessment, and inference monitoring (e.g., TensorBoard, custom dashboards) Experience Requirements 4+ years supporting enterprise AI/ML projects, including large language models, retrieval-augmented generation, and multimodal systems Proven experience in deploying AI models supporting automation, knowledge management, and operational workflows Extensive hands-on expertise in cloud AI deployment, orchestrating model lifecycle, and scalable inference support (preferably in regulated environments) Experience supporting responsible AI practices, model fairness, and security in enterprise settings Day-to-Day Activities Develop, fine-tune, and deploy large language models and multimodal agents supporting enterprise automation workflows Build and automate AI pipelines supporting training, inference, retraining, and model monitoring workflows in a cloud environment Collaborate closely with data scientists, platform teams, and business units to deliver scalable AI solutions supporting operational efficiency Conduct bias, fairness, and security evaluations supporting compliance and trustworthy AI practices Troubleshoot and optimize model inference latency, retraining workflows, and deployment environments supporting enterprise scale Automate model deployment, monitoring, and retraining pipelines supporting continuous delivery and performance tuning Document AI architecture, models, training, and operational procedures supporting audit readiness and governance Qualifications Bachelors or Masters degree in Data Science, Computer Science, AI, or related technical fields 4+ years supporting enterprise AI/ML solutions, including large language models, retrieval-augmented systems, and multimodal agents Certifications supporting cloud platforms (AWS, GCP, Azure) or responsible AI practices are advantageous (preferred) Proven experience supporting or leading compliant, scalable AI systems supporting data privacy and fairness standards Professional Competencies Strong analytical and troubleshooting skills supporting complex model validation, bias detection, and model performance issues Ready to work in hybrid model , for 3 days a week at client office. Leadership qualities to guide and mentor junior AI engineers and promote best practices in responsible AI deployment Stakeholder communication skills supporting requirement translation, reporting, and compliance documentation Adaptability supporting evolving AI research, cloud services, security, and regulatory standards Strategic thinking supporting scalable, secure, and ethical AI systems supporting enterprise objectives Organisational skills to manage multiple models, retraining cycles, and deployment activities efficiently in complex environments"
+  },
+  {
+    "jobId": "080726019457",
+    "title": "Artificial Intelligence Engineer",
+    "companyName": "Hardwin Software Solutions",
+    "experienceText": "4-8 Yrs",
+    "salary": "18-25 Lacs PA",
+    "location": "Bengaluru",
+    "skills": [
+      "Generative AI",
+      "LangChain",
+      "Azure OpenAI",
+      "LLM",
+      "Python",
+      "Tool Calling",
+      "Pinecone",
+      "Agentic AI"
+    ],
+    "createdDate": "2026-07-08T07:53:33.439Z",
+    "portalUrl": "https://www.naukri.com/job-listings-artificial-intelligence-engineer-hardwin-software-solutions-bengaluru-4-to-8-years-080726019457",
+    "description": "Mode of Interview Internal Virtual Internal \u2013 In-person Client Round \u2013 Virtual Job Description: AI Engineer \u2013 GenAI & Multi-Agent Systems. Role Overview We are looking for a highly skilled AI Engineer specializing in Generative AI and Multi-Agent Systems to design and deploy intelligent, autonomous solutions. This role focuses on building LLM-powered, agent-driven architectures that can reason, collaborate, and execute complex workflows across enterprise systems. You will work on cutting-edge Agentic AI frameworks, enabling systems that go beyond prediction to decision-making, orchestration, and autonomous execution. Key Responsibilities * Design and build multi-agent AI systems capable of planning, reasoning, and task execution * Develop applications using LLMs (GPT, Claude, Llama, etc.) with advanced prompt engineering and orchestration * Implement Agentic workflows (planner executor critic memory loops) * Build RAG (Retrieval-Augmented Generation) pipelines with vector databases for enterprise knowledge grounding * Develop tool-using agents that integrate with APIs, databases, and enterprise systems * Architect and deploy AI copilots and autonomous assistants for business workflows * Optimize LLM performance using fine-tuning, prompt chaining, and caching strategies * Implement short-term and long-term memory mechanisms (vector stores, knowledge graphs) * Design multi-agent collaboration protocols (hierarchical, swarm, role-based agents) * Deploy scalable solutions using MLOps + LLMOps practices (monitoring, evaluation, guardrails) * Ensure AI safety, governance, and responsible AI practices Required Skills & Qualifications * Bachelor\u2019s/Master\u2019s in Computer Science, AI, or related field * 3\u20138 years experience in AI/ML with strong focus on Generative AI * Strong Python development skills * Hands-on experience with: LLMs & GenAI frameworks: OpenAI, Hugging Face Transformers Agent frameworks: LangChain, AutoGen, CrewAI, Semantic Kernel RAG pipelines & vector DBs: FAISS, Pinecone, Weaviate * Experience building API-driven, tool-integrated AI agents * Strong understanding of: Prompt engineering & prompt optimization Chain-of-thought reasoning and tool augmentation Context management and token optimization * Experience with cloud platforms (Azure OpenAI preferred, AWS/GCP acceptable) * Knowledge of Docker, Kubernetes, CI/CD pipelines Preferred Qualifications * Experience building multi-agent orchestration systems with role-based coordination * Exposure to agent planning algorithms (ReAct, Plan-and-Execute, Tree-of-Thought) * Experience with LLM evaluation frameworks (RAGAS, TruLens, Promptfoo) * Knowledge of graph-based reasoning / knowledge graphs * Building autonomous systems or copilots in enterprise environments * Domain experience in industrial, energy, or IoT environments Key Competencies * Systems thinking for designing autonomous AI architectures * Strong problem decomposition for agent task design * Ability to balance latency, cost, and accuracy in LLM systems * Communication with business stakeholders to translate workflows into agent pipelines * Innovation mindset with focus on applying agentic AI in production Tech Stack (Modern GenAI Stack) * Languages: Python * Frameworks: LangChain, CrewAI, AutoGen, Semantic Kernel * LLMs: OpenAI GPT, Azure OpenAI, Claude, Llama * Vector DB: Pinecone, Weaviate, FAISS * Orchestration: Airflow, Prefect * Deployment: Docker, Kubernetes * Cloud: Azure AI Studio / Azure ML (preferred) KPIs / Success Metrics * Autonomous task completion rate of agents * Reduction in manual workflows via AI automation * Latency and cost optimization of LLM pipelines * Accuracy and reliability of agent outputs * Adoption rate of AI copilots across teams"
+  },
+  {
+    "jobId": "150626010671",
+    "title": "GenAI Engineer",
+    "companyName": "WOW Softech",
+    "experienceText": "6-9 Yrs",
+    "salary": "Not disclosed",
+    "location": "Hyderabad, Bengaluru",
+    "skills": [
+      "GenAI"
+    ],
+    "createdDate": "2026-06-15T07:33:12.252Z",
+    "portalUrl": "https://www.naukri.com/job-listings-genai-engineer-wow-softech-hyderabad-bengaluru-6-to-9-years-150626010671",
+    "description": "Location: Hyderabad, Bangalore Experience: 6 8.5 Years Job Type: Full-time Overview We are looking for a passionate and experienced AI/ML & Generative AI Engineer to design, develop, and deploy intelligent applications using Large Language Models (LLMs) and Generative AI technologies. The ideal candidate should have strong expertise in AI/ML solutions, GenAI frameworks, cloud integrations, and Python/R-based workflows to solve real-world business challenges. You will work with modern AI tools and technologies such as GitHub Copilot, Gemini, LangChain, LLM agents/assistants , and cloud platforms like AWS, Azure, or GCP to build scalable and impactful AI-driven solutions. Key Responsibilities Design, develop, and deploy AI/ML and Generative AI solutions using LLMs and related technologies. Build GenAI applications, AI agents, and intelligent assistants using frameworks such as LangChain. Utilize tools like GitHub Copilot and Gemini to improve development productivity and accelerate solution delivery. Integrate LLMs with enterprise systems, APIs, databases, and third-party services. Develop scalable cloud-native AI solutions on AWS, Azure, or GCP platforms. Create end-to-end data pipelines and workflows using Python or R for model training, evaluation, and deployment. Fine-tune, optimize, and evaluate LLMs for domain-specific use cases. Implement responsible AI practices, prompt engineering, and output quality validation. Collaborate with cross-functional teams including product, engineering, and business stakeholders. Required Skills 6 \u2013 8.5 years of experience in AI/ML with hands-on expertise in Generative AI and LLM-based solutions. Strong experience with LLMs such as GPT, Llama, Gemini, Mistral, or similar models. Hands-on experience with LangChain or similar frameworks for building GenAI agents and assistants. Strong programming skills in Python and/or R. Experience with cloud platforms such as AWS, Azure, or GCP. Knowledge of APIs, RESTful services, and cloud integrations. Understanding of Machine Learning, NLP, prompt engineering, and vector databases. Experience with CI/CD, MLOps, and DevOps practices. Familiarity with tools such as Pinecone, FAISS, ChromaDB, Docker, and Kubernetes."
+  },
+  {
+    "jobId": "250626014187",
+    "title": "Engineer",
+    "companyName": "Impelsys",
+    "experienceText": "3-6 Yrs",
+    "salary": "Not disclosed",
+    "location": "Bengaluru",
+    "skills": [
+      "Full Stack",
+      "Node.Js",
+      "aws",
+      "React.Js",
+      "Python",
+      "Engineering",
+      "Stack"
+    ],
+    "createdDate": "2026-06-25T06:29:11.542Z",
+    "portalUrl": "https://www.naukri.com/job-listings-engineer-impelsys-bengaluru-3-to-6-years-250626014187",
+    "description": "We are looking for a highly skilled Full Stack Engineer with 3+ years of experience, strong expertise in AWS, Python, and CI/CD pipeline implementation. Experience in React is a plus.Key Responsibilities: Design, develop, and maintain scalable full-stack applications using Python and modern front-end frameworks. Build and manage cloud-native architectures on AWS (EC2, S3, Lambda, RDS, DynamoDB, etc.). Develop and optimize CI/CD pipelines for automated build, testing, and deployment. Collaborate with cross-functional teams to define, design, and ship new features. Ensure application performance, security, and scalability best practices. Troubleshoot production issues and drive root cause analysis. Required Skills: 3+ years of hands-on experience in Full Stack Development Strong proficiency in Python and backend frameworks (Django/FastAPI/Flask) Solid experience with AWS services and cloud deployment Expertise in building and maintaining CI/CD pipelines using tools like Jenkins, GitHub Actions, GitLab CI, or AWS CodePipeline Experience with databases like MySQL, PostgreSQL, or MongoDB Good knowledge of system design and microservices architecture Good to Have : Experience with React.js or other front-end frameworks Exposure to Docker and Kubernetes Knowledge of Terraform or Infrastructure as Code"
+  }
+]
